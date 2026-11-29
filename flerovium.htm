@@ -1,0 +1,2216 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEROVI (Fl - 114) — Nguyên Tố Siêu Nặng 7p², FLNR Dubna &amp; Sắc Ký Khí</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#020617',
+                        },
+                        fl114: {
+                            violet: '#8b5cf6',
+                            cyan: '#06b6d4',
+                            indigo: '#6366f1',
+                            amber: '#f59e0b',
+                        }
+                    },
+                    boxShadow: {
+                        'fl114-violet': '0 0 28px rgba(139, 92, 246, 0.34), 0 0 56px rgba(6, 182, 212, 0.20)',
+                        'fl114-cyan': '0 0 28px rgba(6, 182, 212, 0.34), 0 0 56px rgba(99, 102, 241, 0.22)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Lưới tọa độ khoa học mờ trên nền slate-950 */
+        .scientific-grid {
+            background-color: #020617;
+            background-image:
+                linear-gradient(to right, rgba(139, 92, 246, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(6, 182, 212, 0.045) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+
+        /* Thẻ kính mờ chuẩn phòng thí nghiệm hạt nhân siêu nặng */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        /* Huy hiệu Fl-114 gradient tím - lục lam - chàm */
+        .fl-badge-grad {
+            background: linear-gradient(135deg, #8b5cf6, #06b6d4, #6366f1);
+        }
+    </style>
+</head>
+<body class="scientific-grid text-slate-200 font-sans antialiased selection:bg-violet-500/30 selection:text-violet-200 overflow-x-hidden">
+
+    <!-- Ánh sáng nền tím, lục lam, chàm và hổ phách -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-44 -left-44 w-[32rem] h-[32rem] bg-violet-500/14 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-44 w-[36rem] h-[36rem] bg-cyan-500/12 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/4 w-[28rem] h-[28rem] bg-indigo-500/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- 1. THANH ĐIỀU HƯỚNG DÍNH PHÍA TRÊN (#top) -->
+    <nav id="top" class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/85 border-b border-violet-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Huy hiệu Fl-114 · FLEROVIUM -->
+                <a href="#top" class="flex items-center gap-3 group flex-shrink-0">
+                    <span class="fl-badge-grad px-2.5 h-9 rounded-xl flex items-center justify-center text-slate-950 font-mono font-extrabold text-sm tracking-tight shadow-fl114-violet group-hover:scale-105 transition-transform">
+                        Fl-114
+                    </span>
+                    <div class="flex flex-col">
+                        <span class="font-bold tracking-wider text-white text-sm sm:text-base leading-none">
+                            Fl-114 · FLEROVIUM
+                        </span>
+                        <span class="text-[10px] font-mono text-cyan-300 tracking-widest mt-0.5">
+                            Z = 114 • [289] u • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² • Nhóm 14, Chu kỳ 7
+                        </span>
+                    </div>
+                </a>
+
+                <!-- 6 liên kết điều hướng mượt -->
+                <div class="hidden lg:flex items-center space-x-5 text-sm font-medium text-slate-300">
+                    <a href="#overview" class="hover:text-violet-300 transition-colors">Tổng quan</a>
+                    <a href="#atom" class="hover:text-cyan-300 transition-colors">Nguyên tử</a>
+                    <a href="#history" class="hover:text-indigo-300 transition-colors">Lịch sử &amp; Phổ</a>
+                    <a href="#lab" class="hover:text-amber-300 transition-colors">Phòng thí nghiệm</a>
+                    <a href="#applications" class="hover:text-violet-300 transition-colors">Ứng dụng</a>
+                    <a href="#quiz" class="hover:text-cyan-300 transition-colors">Câu hỏi</a>
+                </div>
+
+                <!-- Huy hiệu trạng thái nhanh -->
+                <div class="flex items-center">
+                    <a href="#lab" class="px-3.5 py-1.5 rounded-xl bg-violet-500/15 border border-violet-400/40 text-violet-200 hover:bg-violet-500/25 hover:shadow-fl114-violet transition-all flex items-center gap-1.5 text-xs sm:text-sm font-mono font-bold">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                        <span>Chu kỳ 7 · Nhóm 14 · 7p²</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION & THẺ Ô NGUYÊN TỐ TUẦN HOÀN TƯƠNG TÁC Fl - 114 (#overview) -->
+    <header id="overview" class="relative z-10 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/80 scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Cột trái: Tiêu đề, phụ đề, nút hành động & 6 chỉ số -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-violet-500/35 text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-violet-400 animate-pulse"></span>
+                        <span class="text-violet-300">NGUYÊN TỐ SIÊU NẶNG · CHU KỲ 7 · KHỐI p · NHÓM 14</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-cyan-300">FLNR DUBNA · IUPAC 30–31/05/2012</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-none">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-violet-300 via-cyan-300 to-amber-300">
+                            Flerovi (Fl - 114)
+                        </span>
+                    </h1>
+
+                    <p class="text-lg sm:text-2xl font-semibold text-slate-200 leading-snug max-w-3xl">
+                        Nguyên tố siêu nặng chu kỳ 7 thuộc khối p trong Nhóm 14 với sự bền vững tương đối tính của cặp electron <span class="font-mono text-cyan-300">7s²</span> và phân lớp đóng <span class="font-mono text-violet-300">7p₁/₂²</span>
+                    </p>
+
+                    <p class="text-slate-300/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        <strong class="text-white">Flerovi (Fl, Z = 114)</strong> là nguyên tố siêu nặng được quan sát lần đầu vào cuối năm <strong class="text-violet-300">1998 / đầu năm 1999</strong> tại <strong class="text-cyan-300">Phòng thí nghiệm Phản ứng Hạt nhân Flerov (FLNR, JINR Dubna)</strong> qua phản ứng hợp hạch <span class="font-mono text-amber-300">²⁴⁴Pu + ⁴⁸Ca</span>, và được IUPAC phê chuẩn tên gọi chính thức ngày <strong class="text-white">30–31/05/2012</strong> nhằm vinh danh nhà vật lý hạt nhân <strong class="text-violet-300">Georgy Flyorov</strong>. Hiệu ứng tương đối tính mạnh làm co rút <span class="font-mono text-cyan-300">7s²</span> và hạ thấp <span class="font-mono text-violet-300">7p₁/₂²</span> tạo nên vỏ con bán-kín tương đối tính, khiến <span class="font-mono text-amber-300">Fl</span> thể hiện tính dễ bay hơi và tương tác yếu hơn kỳ vọng cho một kim loại Nhóm 14 thông thường.
+                    </p>
+
+                    <!-- Nút điều hướng -->
+                    <div class="flex flex-wrap gap-4 pt-1">
+                        <a href="#atom" class="px-6 py-3.5 rounded-xl fl-badge-grad text-slate-950 font-bold text-sm sm:text-base shadow-fl114-violet hover:scale-[1.02] transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/>
+                            </svg>
+                            <span>Mô Hình Nguyên Tử ²⁸⁹Fl</span>
+                        </a>
+                        <a href="#lab" class="px-6 py-3.5 rounded-xl glass-card border border-cyan-400/45 hover:border-cyan-400 text-cyan-200 font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M9 3h6"/><path d="M10 9V3"/><path d="M14 9V3"/><path d="M10 9l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9"/>
+                            </svg>
+                            <span>Phòng Thí Nghiệm ²⁴⁴Pu + ⁴⁸Ca &amp; Sắc Ký Khí</span>
+                        </a>
+                    </div>
+
+                    <!-- 6 chỉ số tổng quan -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-4">
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-violet-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Số hiệu / Khối lượng chuẩn</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-violet-300 mt-1.5">Z = 114 · [289] u</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Nhóm 14 · Chu kỳ 7</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-cyan-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Cấu hình dự đoán</div>
+                            <div class="text-[10px] font-mono font-extrabold text-cyan-300 mt-1.5">[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² (7p₁/₂²)</div>
+                            <div class="text-[10px] text-cyan-200/80 mt-0.5">Đóng vỏ phụ 7p₁/₂²</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-amber-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Độ bay hơi &amp; Pha</div>
+                            <div class="text-[11px] font-mono font-extrabold text-amber-300 mt-1.5">Dễ bay hơi / Rắn dự đoán</div>
+                            <div class="text-[10px] text-amber-200/80 mt-0.5">Hấp phụ yếu trên Au</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-indigo-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Khối lượng riêng dự đoán</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-indigo-300 mt-1.5">~11,4 g/cm³</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Ước tính lý thuyết</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-cyan-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Đồng vị tiêu biểu</div>
+                            <div class="text-[11px] font-mono font-extrabold text-cyan-300 mt-1.5">²⁸⁹Fl (t₁/₂ ~ 1,9–2,6 s)</div>
+                            <div class="text-[10px] text-cyan-200/80 mt-0.5">N = 175 neutron</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-violet-400/45 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Phân rã chính</div>
+                            <div class="text-[11px] font-mono font-extrabold text-violet-300 mt-1.5">Alpha (α) &amp; Tự phân hạch (SF)</div>
+                            <div class="text-[10px] text-violet-200/80 mt-0.5">Chuỗi Cn → Ds → Hs</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ ô nguyên tố tuần hoàn tương tác Fl - 114 chuyển đổi 2 chế độ -->
+                <div class="lg:col-span-4 flex justify-center lg:justify-end">
+                    <div id="fl114PeriodicTile" role="button" tabindex="0"
+                        title="Nhấp để chuyển đổi giữa Chế độ A: Siêu nặng 7p² & Nhóm 14 và Chế độ B: Tổng hợp ²⁴⁴Pu + ⁴⁸Ca & Sắc ký khí Au"
+                        class="relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-violet-400/65 shadow-fl114-violet transition-all duration-500 hover:scale-[1.02]">
+
+                        <div class="flex justify-between items-start">
+                            <span id="tileZ114" class="font-mono text-4xl font-extrabold text-violet-300 transition-colors">114</span>
+                            <div class="text-right">
+                                <span id="tileBadge114" class="inline-block px-2.5 py-0.5 rounded-full bg-violet-500/20 text-violet-200 font-mono text-[10px] border border-violet-400/40 transition-all">
+                                    Siêu nặng 7p² &amp; Nhóm 14
+                                </span>
+                                <div class="text-xs font-mono text-slate-400 mt-1.5">2, 8, 18, 32, 32, 18, 4</div>
+                            </div>
+                        </div>
+
+                        <div class="my-5 text-center">
+                            <div id="tileSymbol114" class="text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-violet-200 to-cyan-300 drop-shadow-[0_0_20px_rgba(139,92,246,0.65)] transition-all duration-500">
+                                Fl
+                            </div>
+                            <div class="text-xl font-bold tracking-widest text-white uppercase mt-1.5">
+                                Flerovium
+                            </div>
+                            <div id="tileSub114" class="text-xs font-mono text-cyan-300 mt-1">
+                                [289] u • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² (7p₁/₂²) • Nhóm 14
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-2xl bg-slate-950/85 border border-slate-800/90 space-y-1.5 text-[11px] font-mono">
+                            <div class="flex justify-between">
+                                <span id="tileKey1Label" class="text-slate-400">Hiệu ứng lượng tử:</span>
+                                <span id="tileKey1Val" class="text-violet-300 font-bold">Bền 7s² &amp; đóng vỏ 7p₁/₂²</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span id="tileKey2Label" class="text-slate-400">Hành vi hóa học:</span>
+                                <span id="tileKey2Val" class="text-cyan-300 font-bold">Dễ bay hơi • Trạng thái +2</span>
+                            </div>
+                            <div id="tileSummary114" class="text-slate-300 font-sans pt-1 border-t border-slate-800/70">
+                                Phân lớp 7p₁/₂² hạ năng lượng mạnh do tách spin-quỹ đạo, tạo cấu trúc bán-kín làm Fl có tính bay hơi cao hơn nhiều so với chì (Pb).
+                            </div>
+                        </div>
+
+                        <div class="mt-3 flex items-center justify-between gap-2">
+                            <button type="button" id="toggleFl114TileBtn"
+                                class="w-full py-2 px-3 rounded-xl bg-violet-500/15 hover:bg-violet-500/25 border border-violet-400/40 text-violet-200 font-mono text-[11px] font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer">
+                                <svg class="w-3.5 h-3.5 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+                                </svg>
+                                <span id="toggleFl114TileLabel">Đổi sang: Tổng hợp ²⁴⁴Pu + ⁴⁸Ca &amp; Sắc ký khí Au</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-24">
+
+        <!-- 3. MÔ HÌNH NGUYÊN TỬ & HẠT NHÂN ²⁸⁹Fl TƯƠNG TÁC (#atom) -->
+        <section id="atom" class="scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full fl-badge-grad shadow-fl114-violet"></span>
+                        Mô Hình Nguyên Tử &amp; Hạt Nhân Flerovi-289 (²⁸⁹Fl)
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Hạt nhân <span class="text-violet-300 font-mono">²⁸⁹Fl</span> gồm <span class="text-violet-400 font-mono">114 proton</span> và <span class="text-slate-200 font-mono">175 neutron</span> dao động tại tâm, bao quanh bởi <span class="text-cyan-300 font-mono">114 electron</span> trên 7 lớp vỏ (<span class="font-mono text-white">K:2, L:8, M:18, N:32, O:32, P:18, Q:4</span>), làm nổi bật phân lớp <span class="font-mono text-indigo-300">5f¹⁴</span> (lớp O), <span class="font-mono text-cyan-300">6d¹⁰</span> (lớp P) và cụm <span class="font-mono text-violet-300">7s² 7p₁/₂²</span> bền vững tương đối tính (lớp Q).
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-300 glass-card px-3.5 py-2 rounded-xl border border-slate-800">
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-violet-400 inline-block"></span> Proton (114)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 inline-block"></span> Neutron (175)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-cyan-400 inline-block shadow-[0_0_8px_#06b6d4]"></span> 7s² &amp; 7p₁/₂²</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 glass-card border border-slate-800 rounded-3xl p-4 sm:p-6">
+                <!-- Khung Canvas Nguyên tử Fl-289 -->
+                <div class="lg:col-span-7 relative rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center min-h-[450px] sm:min-h-[540px]" id="fl114-atom-wrapper">
+                    <canvas id="fl114AtomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- HUD thông tin nguyên tử -->
+                    <div class="absolute top-3 left-3 pointer-events-none font-mono text-[11px] sm:text-xs bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 space-y-0.5 max-w-[92%]">
+                        <div class="text-slate-300">HẠT NHÂN: <span class="text-violet-300">²⁸⁹Fl (114p + 175n) • t₁/₂ ~ 1,9–2,6 s</span></div>
+                        <div id="fl114PulseHud" class="text-cyan-300">CẤU HÌNH: [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² (7p₁/₂²) • SẴN SÀNG PHÁT XUNG α (⁴He²⁺) &amp; γ</div>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển & kiểm tra 7 lớp vỏ (K → Q) -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-4 bg-slate-900/90 p-5 rounded-2xl border border-slate-800">
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2.5">
+                            <h3 class="font-bold text-white text-base sm:text-lg flex items-center gap-2">
+                                <svg class="w-4 h-4 text-violet-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
+                                </svg>
+                                <span>Điều Khiển ²⁸⁹Fl</span>
+                            </h3>
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <button type="button" id="fl114AlphaGammaBtn"
+                                    class="px-2.5 py-1.5 rounded-xl bg-violet-500/20 border border-violet-400/45 text-violet-200 font-mono text-[11px] font-bold hover:bg-violet-500/30 transition-all flex items-center gap-1 cursor-pointer">
+                                    <svg class="w-3.5 h-3.5 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                                    </svg>
+                                    <span>Phát xung α (⁴He²⁺) &amp; γ</span>
+                                </button>
+                                <button type="button" id="fl114PlayPauseBtn"
+                                    class="px-3 py-1.5 rounded-xl bg-violet-500/20 border border-violet-400/40 text-violet-200 font-mono text-xs font-bold hover:bg-violet-500/30 transition-all cursor-pointer">
+                                    Tạm dừng
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Thanh trượt tốc độ quay -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <label for="fl114SpeedSlider" class="text-slate-300 font-medium">Tốc độ quay quỹ đạo electron</label>
+                                <span id="fl114SpeedValue" class="font-mono text-violet-400 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="fl114SpeedSlider" min="0.2" max="2.5" step="0.1" value="1"
+                                class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-violet-400">
+                        </div>
+
+                        <!-- Chuyển đổi phép chiếu 2D / 3D -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Phép chiếu quỹ đạo 2D / 3D</div>
+                                <div class="text-[11px] text-slate-400">Mặt phẳng 2D hoặc nghiêng không gian 3D</div>
+                            </div>
+                            <button type="button" id="toggleFl1143DBtn"
+                                class="px-3 py-1 rounded-lg bg-cyan-500/20 border border-cyan-400/40 text-cyan-200 font-mono text-xs font-bold hover:bg-cyan-500/30 transition-all cursor-pointer">
+                                Phép chiếu: 3D
+                            </button>
+                        </div>
+
+                        <!-- Bật/tắt đường quỹ đạo -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Hiển thị 7 quỹ đạo lớp vỏ</div>
+                                <div class="text-[11px] text-slate-400">K, L, M, N, O, P, Q (114 electron)</div>
+                            </div>
+                            <button type="button" id="toggleFl114OrbitsBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-violet-500 transition-colors duration-200">
+                                <span id="toggleFl114OrbitsKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Nhấn mạnh phân lớp tương đối tính 7s² & 7p₁/₂² -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Nhấn mạnh 7s² &amp; 7p₁/₂² tương đối tính</div>
+                                <div class="text-[11px] text-slate-400">Làm nổi bật cặp 7s² và phân lớp đóng 7p₁/₂²</div>
+                            </div>
+                            <button type="button" id="toggleFl114RelEmphasisBtn"
+                                class="px-3 py-1 rounded-lg bg-amber-500/20 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold hover:bg-amber-500/30 transition-all cursor-pointer">
+                                7s² 7p₁/₂²: Bật
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bảng kiểm tra 7 lớp vỏ tương tác (K → Q) -->
+                    <div class="p-3.5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2">
+                        <div class="flex justify-between items-center text-xs font-mono">
+                            <span class="text-slate-400 uppercase">Kiểm tra 7 lớp vỏ (nhấp K → Q)</span>
+                            <span class="text-cyan-300 font-bold">5f¹⁴ 6d¹⁰ 7s² 7p² • 114 e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-4 sm:grid-cols-7 gap-1 text-center font-mono">
+                            <button type="button" data-fl-shell="K"
+                                class="fl-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-violet-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">K (n=1)</div>
+                                <div class="text-xs font-bold text-white">2</div>
+                            </button>
+                            <button type="button" data-fl-shell="L"
+                                class="fl-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-violet-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">L (n=2)</div>
+                                <div class="text-xs font-bold text-white">8</div>
+                            </button>
+                            <button type="button" data-fl-shell="M"
+                                class="fl-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-violet-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">M (n=3)</div>
+                                <div class="text-xs font-bold text-white">18</div>
+                            </button>
+                            <button type="button" data-fl-shell="N"
+                                class="fl-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-violet-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">N (n=4)</div>
+                                <div class="text-xs font-bold text-white">32</div>
+                            </button>
+                            <button type="button" data-fl-shell="O"
+                                class="fl-shell-item p-1.5 rounded-lg bg-indigo-950/65 border border-indigo-400/50 hover:border-indigo-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-indigo-300">O (5f¹⁴)</div>
+                                <div class="text-xs font-bold text-indigo-200">32</div>
+                            </button>
+                            <button type="button" data-fl-shell="P"
+                                class="fl-shell-item p-1.5 rounded-lg bg-cyan-950/65 border border-cyan-400/50 hover:border-cyan-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-cyan-300">P (6d¹⁰)</div>
+                                <div class="text-xs font-bold text-cyan-200">18</div>
+                            </button>
+                            <button type="button" data-fl-shell="Q"
+                                class="fl-shell-item p-1.5 rounded-lg bg-violet-950/85 border-2 border-violet-400 transition-all cursor-pointer">
+                                <div class="text-[9px] text-violet-300">Q (7s²7p²)</div>
+                                <div class="text-xs font-bold text-violet-200">4</div>
+                            </button>
+                        </div>
+                        <div id="fl114ShellDetail" class="text-[11px] text-slate-300 font-sans pt-1 bg-slate-900/70 p-2.5 rounded-xl border border-slate-800/80">
+                            <strong class="text-violet-300 font-mono">Lớp Q (n=7 • 4 e⁻ — Phân lớp 7s² &amp; 7p₁/₂²):</strong> Cặp <span class="font-mono text-cyan-300">7s²</span> co rút sâu và phân mức <span class="font-mono text-violet-300">7p₁/₂²</span> hạ năng lượng mạnh do tương tác spin-quỹ đạo, tạo khe năng lượng lớn tới <span class="font-mono text-amber-300">7p₃/₂</span> và khiến <span class="font-mono text-white">Fl</span> dễ bay hơi hơn dự đoán đơn thuần từ chì.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. LỊCH SỬ KHÁM PHÁ FLNR DUBNA, CÔNG NHẬN IUPAC & BIỂU ĐỒ TƯƠNG TÁC (#history) -->
+        <section id="history" class="scroll-mt-20 space-y-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Lịch sử quan sát tại FLNR Dubna (1998/1999), xác nhận (2004–2009) & IUPAC (30–31/05/2012) -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-violet-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-violet-500/15 border border-violet-400/30 flex items-center justify-center text-violet-300">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Khám Phá Tại FLNR Dubna (1998–1999) &amp; Tên Gọi Flerovium (2012)</h2>
+                                <p class="text-xs font-mono text-slate-400">Yu. Ts. Oganessian, V. Utyonkov &amp; cộng sự • Hợp tác LLNL • IUPAC 30–31/05/2012</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm text-slate-300 leading-relaxed">
+                            <p>
+                                Vào cuối năm <strong class="text-white">1998 / đầu năm 1999</strong>, nhóm nghiên cứu do <strong class="text-violet-300">Yu. Ts. Oganessian</strong> và <strong class="text-cyan-300">V. Utyonkov</strong> dẫn đầu tại <strong class="text-amber-300">Phòng thí nghiệm Phản ứng Hạt nhân Flerov (FLNR, JINR Dubna)</strong>, phối hợp cùng <strong class="text-white">Phòng thí nghiệm Quốc gia Lawrence Livermore (LLNL)</strong>, đã tổng hợp hạt nhân nguyên tố 114 bằng cách bắn chùm ion <span class="font-mono text-cyan-300">⁴⁸Ca</span> vào bia <span class="font-mono text-violet-300">²⁴⁴Pu</span> (<span class="font-mono text-amber-300">²⁴⁴Pu + ⁴⁸Ca → ²⁹²Fl* → ²⁸⁹Fl + 3n</span> và <span class="font-mono text-cyan-300">²⁸⁸Fl + 4n</span>).
+                            </p>
+                            <p>
+                                Các chuỗi phân rã alpha và sự kiện tự phân hạch (SF) tiếp tục được xác nhận qua nhiều chiến dịch thực nghiệm giai đoạn <strong class="text-white">2004–2009</strong> tại Dubna và các phòng thí nghiệm độc lập. Ngày <strong class="text-amber-300">30–31 tháng 5 năm 2012</strong>, IUPAC chính thức phê chuẩn tên gọi <strong class="text-white">Flerovium (Fl)</strong> để tri ân <strong class="text-violet-300">Georgy Flyorov</strong> — người sáng lập FLNR và tiên phong trong vật lý nguyên tố siêu nặng.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-violet-950/35 border border-violet-400/25 text-xs text-violet-200 flex items-center gap-2.5">
+                        <svg class="w-4 h-4 text-cyan-300 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+                        </svg>
+                        <span><strong>Dấu ấn ⁴⁸Ca:</strong> Phản ứng ²⁴⁴Pu + ⁴⁸Ca tạo ra hạt nhân siêu nặng giàu neutron gần vùng đảo bền vững với tiết diện cỡ vài picobarn.</span>
+                    </div>
+                </div>
+
+                <!-- Bảng thông số đặc trưng của Flerovium -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-cyan-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-300">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Thông Số Hạt Nhân &amp; Hóa Học Nhóm 14</h2>
+                                <p class="text-xs font-mono text-slate-400">Chu kỳ 7 • Khối p • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² (7p₁/₂²)</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Số hiệu / Khối lượng chuẩn</span>
+                                <span class="font-mono font-bold text-violet-300">Z = 114 · [289] u</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Cấu hình dự đoán &amp; lớp vỏ</span>
+                                <span class="font-mono font-bold text-cyan-300">[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² (7p₁/₂²)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Độ bay hơi &amp; Pha dự đoán</span>
+                                <span class="font-mono font-bold text-amber-300">Dễ bay hơi / Rắn dự đoán (~11,4 g/cm³)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Đồng vị tiêu biểu</span>
+                                <span class="font-mono font-bold text-indigo-300">²⁸⁹Fl (t₁/₂ ~ 1,9–2,6 s) • ²⁸⁶Fl – ²⁸⁸Fl</span>
+                            </li>
+                            <li class="flex justify-between py-2">
+                                <span class="text-slate-400">Phân rã chính</span>
+                                <span class="font-mono font-bold text-violet-300">Alpha (α) &amp; Tự phân hạch (SF)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-5 pt-3 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between font-mono">
+                        <span>Nhóm 14 (C, Si, Ge, Sn, Pb, Fl)</span>
+                        <span class="text-cyan-300">E* (20–55 MeV) • E_α (8,5–11,0 MeV)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 tab tương tác ('Fl⁰', 'Fl²⁺ / Fl⁴⁺', '²⁸⁹Fl', '²⁸⁶Fl – ²⁸⁸Fl') & Biểu đồ Canvas -->
+            <div class="rounded-3xl glass-card border border-violet-500/30 p-6 sm:p-8 shadow-fl114-violet space-y-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-cyan-300">4 Trạng thái / Đồng vị &amp; Biểu đồ Tiết diện / Tỷ lệ ngưng tụ</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Cấu Trúc Tương Đối Tính 7p₁/₂², Trạng Thái Hóa Học &amp; Động Học Đồng Vị Flerovium
+                        </h3>
+                    </div>
+
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnFlTab0"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-violet-400 text-slate-950 transition-all cursor-pointer">
+                            Fl⁰
+                        </button>
+                        <button type="button" id="btnFlTabIon"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer">
+                            Fl²⁺ / Fl⁴⁺
+                        </button>
+                        <button type="button" id="btnFlTab289"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-indigo-300 hover:text-white transition-all cursor-pointer">
+                            ²⁸⁹Fl
+                        </button>
+                        <button type="button" id="btnFlTab286_288"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer">
+                            ²⁸⁶Fl – ²⁸⁸Fl
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Cột thông tin chi tiết tab đang chọn -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span id="flStateSwatch" class="w-6 h-6 rounded-full bg-violet-400 shadow-[0_0_16px_rgba(139,92,246,0.85)] flex-shrink-0 transition-all"></span>
+                            <span id="flStateBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-500/15 border border-violet-400/40 text-violet-200 font-mono text-xs font-bold">
+                                Fl⁰ ([Rn] 5f¹⁴ 6d¹⁰ 7s² 7p₂) • Đóng vỏ phụ 7p₁/₂²
+                            </span>
+                        </div>
+
+                        <h4 id="flStateTitle" class="text-xl font-bold text-white">
+                            Nguyên Tử Trung Hòa Fl⁰ — Bền Vững Tương Đối Tính &amp; Độ Bay Hơi Cao
+                        </h4>
+
+                        <p id="flStateDesc" class="text-sm text-slate-300 leading-relaxed">
+                            Trong nguyên tử <strong class="text-violet-300">Fl⁰</strong>, hiệu ứng tương đối tính làm co rút lớp vỏ <strong class="font-mono text-cyan-300">7s²</strong> và hạ thấp mức <strong class="font-mono text-violet-300">7p₁/₂²</strong>, tạo nên cấu hình lớp ngoài đóng-bán-kín khá bền. Điều này làm giảm khả năng tạo liên kết kim loại mạnh, khiến <span class="font-mono text-amber-300">Fl</span> dễ bay hơi hơn nhiều so với chì (<span class="font-mono text-slate-300">Pb</span>).
+                        </p>
+
+                        <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-1.5 text-xs font-mono">
+                            <div class="text-slate-400">Thông số đặc trưng:</div>
+                            <div id="flStateHighlight" class="text-violet-300 font-bold text-sm">Khối lượng riêng dự đoán ~11,4 g/cm³ • Tương tác yếu trên bề mặt Au</div>
+                            <div id="flStateNote" class="text-slate-400 font-sans pt-1">
+                                Khoảng cách lớn giữa 7p₁/₂ và 7p₃/₂ làm Flerovi có nhiều nét tương đồng về độ bay hơi với nguyên tố khí hiếm hoặc kim loại bay hơi.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biểu đồ Canvas tương tác (E* 20–55 MeV hoặc E_α 8,5–11,0 MeV theo Tiết diện / Tỷ lệ ngưng tụ) -->
+                    <div class="lg:col-span-7 rounded-2xl bg-slate-950 border border-slate-800 p-4 sm:p-5 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div id="flChartHeaderTitle" class="text-xs font-mono font-bold text-white">
+                                    TIẾT DIỆN HỢP HẠCH (pb) THEO NĂNG LƯỢNG KÍCH THÍCH E* (20–55 MeV)
+                                </div>
+                                <div id="flSpecHoverReadout" class="text-[11px] font-mono text-cyan-300 mt-0.5">
+                                    Di chuột qua biểu đồ để xem đường gióng chữ thập, giá trị trục hoành, Tiết diện / Tỷ lệ ngưng tụ &amp; giải thích
+                                </div>
+                            </div>
+                            <span id="flSpecModeTag" class="px-2.5 py-1 rounded-lg bg-violet-500/15 border border-violet-400/35 text-violet-200 font-mono text-[11px] self-start sm:self-auto">
+                                E* (20–55 MeV) • Tiết diện (pb)
+                            </span>
+                        </div>
+                        <canvas id="flSpectrumCanvas" class="w-full h-56 sm:h-64 block cursor-crosshair"></canvas>
+                        <div class="flex flex-wrap justify-between text-[11px] font-mono text-slate-400 pt-1">
+                            <span id="flCurveLegend" class="text-violet-300 font-bold">● Đường liền: Tiết diện / Tỷ lệ ngưng tụ • Đường đứt: Kênh phụ / Đường bao đối chiếu</span>
+                            <span class="text-cyan-300">● Di chuột trên biểu đồ để đọc giá trị chi tiết</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PHÒNG THÍ NGHIỆM KHOA HỌC HAI CHẾ ĐỘ (#lab) -->
+        <section id="lab" class="scroll-mt-20">
+            <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-violet-950/35 glass-card border border-violet-500/35 p-6 sm:p-10 shadow-fl114-violet">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-950/90 border border-violet-400/40 text-violet-300 text-xs font-mono mb-2.5">
+                            <span>PHÒNG THÍ NGHIỆM KHOA HỌC FLEROVIUM (Fl - 114)</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white">
+                            Phản Ứng Tổng Hợp ²⁴⁴Pu + ⁴⁸Ca | Sắc Ký Khí &amp; Chuỗi Phân Rã
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-1.5">
+                            Chuyển đổi giữa <strong class="text-violet-300">Chế độ A: Phản ứng tổng hợp ²⁴⁴Pu + ⁴⁸Ca</strong> (thanh trượt năng lượng chùm ion <span class="font-mono text-white">230–275 MeV</span>, chọn kênh thoát neutron <span class="font-mono text-amber-300">3n / 4n / 5n</span>, hiển thị năng lượng kích thích <span class="font-mono text-cyan-300">E* (MeV)</span>, xác suất sống sót của hạt nhân hợp thành, tiết diện <span class="font-mono text-violet-300">pb</span> và số nguyên tử kỳ vọng mỗi tuần) và <strong class="text-cyan-300">Chế độ B: Sắc ký khí &amp; Chuỗi phân rã</strong> (bộ điều khiển gradient nhiệt sắc ký nhiệt <span class="font-mono text-amber-300">+35 °C đến -170 °C</span> trên đầu dò vàng <span class="font-mono text-white">Au</span> / <span class="font-mono text-cyan-300">SiO₂</span> cùng so sánh độ bay hơi của <span class="font-mono text-violet-300">Fl</span> với <span class="font-mono text-white">Cn, Hg, Pb</span>).
+                        </p>
+                    </div>
+
+                    <!-- Bộ chuyển đổi 2 chế độ phòng thí nghiệm -->
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnFlLabModeA"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-violet-400 text-slate-950 shadow-fl114-violet transition-all cursor-pointer">
+                            Chế độ A: Phản ứng tổng hợp ²⁴⁴Pu + ⁴⁸Ca
+                        </button>
+                        <button type="button" id="btnFlLabModeB"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer">
+                            Chế độ B: Sắc ký khí &amp; Chuỗi phân rã
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-stretch">
+                    <!-- Cột điều khiển & số đọc trực tiếp -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+
+                        <!-- Bảng điều khiển Chế độ A: Phản ứng tổng hợp ²⁴⁴Pu + ⁴⁸Ca -->
+                        <div id="flSynthesisPanel" class="bg-slate-950/90 p-5 rounded-2xl border border-violet-500/30 space-y-4">
+                            <div>
+                                <label for="flChannelSelect" class="block text-sm font-semibold text-white mb-1.5">Chọn bia &amp; kênh thoát neutron (²⁴⁴Pu + ⁴⁸Ca):</label>
+                                <select id="flChannelSelect"
+                                    class="w-full p-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs sm:text-sm font-mono focus:outline-none focus:border-violet-400">
+                                    <option value="3n">Bia ²⁴⁴Pu + ⁴⁸Ca → ²⁸⁹Fl + 3n (E* tối ưu ~33–36 MeV)</option>
+                                    <option value="4n">Bia ²⁴⁴Pu + ⁴⁸Ca → ²⁸⁸Fl + 4n (E* tối ưu ~41–44 MeV)</option>
+                                    <option value="5n">Bia ²⁴⁴Pu + ⁴⁸Ca → ²⁸⁷Fl + 5n (E* cao ~49–52 MeV)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="flBeamSlider" class="text-sm font-semibold text-white">Năng lượng chùm ion ⁴⁸Ca (230 – 275 MeV):</label>
+                                    <span id="flBeamValue" class="text-xl font-mono font-extrabold text-cyan-300">242,0 MeV</span>
+                                </div>
+                                <input type="range" id="flBeamSlider" min="230" max="275" step="0.5" value="242"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-cyan-400 via-violet-500 to-amber-400 accent-white">
+                            </div>
+
+                            <!-- Các nút mốc năng lượng nhanh -->
+                            <div class="grid grid-cols-3 gap-1.5 font-mono text-[11px]">
+                                <button type="button" data-fl-beam="242"
+                                    class="fl-beam-preset py-1.5 px-2 rounded-lg bg-slate-900 hover:bg-violet-950 border border-violet-400/35 text-violet-200 font-bold transition-all cursor-pointer">
+                                    242 MeV (3n)
+                                </button>
+                                <button type="button" data-fl-beam="252"
+                                    class="fl-beam-preset py-1.5 px-2 rounded-lg bg-slate-900 hover:bg-cyan-950 border border-cyan-400/35 text-cyan-200 font-bold transition-all cursor-pointer">
+                                    252 MeV (4n)
+                                </button>
+                                <button type="button" data-fl-beam="262"
+                                    class="fl-beam-preset py-1.5 px-2 rounded-lg bg-slate-900 hover:bg-amber-950 border border-amber-400/35 text-amber-200 font-bold transition-all cursor-pointer">
+                                    262 MeV (5n)
+                                </button>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-violet-950/25 border border-violet-400/25 text-xs text-slate-300 space-y-1.5 font-mono">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Năng lượng kích thích E*:</span>
+                                    <span id="flExcitationReadout" class="text-cyan-300 font-bold">~34,5 MeV</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Xác suất sống sót hạt nhân hợp thành:</span>
+                                    <span id="flSurvivalReadout" class="text-amber-300 font-bold">~2,8 × 10⁻⁸</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Tiết diện phản ứng (σ):</span>
+                                    <span id="flCrossSectionReadout" class="text-violet-300 font-bold">~8,4 pb</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Nguyên tử kỳ vọng / tuần:</span>
+                                    <span id="flWeeklyAtomsReadout" class="text-emerald-300 font-bold">~14,2 nguyên tử / tuần</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bảng điều khiển Chế độ B: Sắc ký khí & Chuỗi phân rã -->
+                        <div id="flChromatographyPanel" class="hidden bg-slate-950/90 p-5 rounded-2xl border border-cyan-500/35 space-y-4">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="flTempSlider" class="text-sm font-semibold text-white">Gradient nhiệt sắc ký (+35 °C đến -170 °C):</label>
+                                    <span id="flTempValue" class="text-xl font-mono font-extrabold text-amber-300">-65 °C</span>
+                                </div>
+                                <input type="range" id="flTempSlider" min="-170" max="35" step="5" value="-65"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-cyan-400 via-indigo-400 to-amber-400 accent-white">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Bề mặt đầu dò sắc ký nhiệt:</label>
+                                <div class="grid grid-cols-2 gap-2 font-mono text-xs">
+                                    <button type="button" id="btnDetectorAu"
+                                        class="p-2 rounded-xl bg-amber-400 text-slate-950 font-bold border border-amber-300 transition-all cursor-pointer">
+                                        Đầu dò Vàng (Au)
+                                    </button>
+                                    <button type="button" id="btnDetectorSiO2"
+                                        class="p-2 rounded-xl bg-slate-900 text-cyan-300 hover:text-white font-bold border border-slate-700 transition-all cursor-pointer">
+                                        Đầu dò Thạch anh (SiO₂)
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div id="flAdsorptionReadout" class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 text-xs font-mono space-y-1">
+                                <div class="text-cyan-300 font-bold">Entanpi hấp phụ dự đoán (-ΔH_ads): ~35–50 kJ/mol trên Au</div>
+                                <div class="text-[11px] text-slate-300 font-sans">
+                                    Chuỗi phân rã tiêu biểu: ²⁸⁹Fl (α, ~2,1 s) → ²⁸⁵Cn (α, ~29 s) → ²⁸¹Ds (SF / α) → ²⁷⁷Hs.
+                                </div>
+                            </div>
+
+                            <!-- Bảng so sánh độ bay hơi Fl với Cn, Hg, Pb -->
+                            <div class="overflow-x-auto rounded-xl border border-slate-800">
+                                <table class="w-full text-left font-mono text-[11px]">
+                                    <thead class="bg-slate-900 text-slate-300 border-b border-slate-800">
+                                        <tr>
+                                            <th class="py-1.5 px-2">Ng.tố</th>
+                                            <th class="py-1.5 px-2">Cấu hình</th>
+                                            <th class="py-1.5 px-2">Độ bay hơi</th>
+                                            <th class="py-1.5 px-2">Tương tác Au</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-800/80 bg-slate-950/90 text-slate-300">
+                                        <tr class="bg-violet-950/40">
+                                            <td class="py-1.5 px-2 font-extrabold text-violet-300">Fl (114)</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">7s² 7p₁/₂²</td>
+                                            <td class="py-1.5 px-2 text-amber-300 font-bold">Rất cao (dễ bay hơi)</td>
+                                            <td class="py-1.5 px-2 text-slate-200">Yếu / Vật lý</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-cyan-300">Cn (112)</td>
+                                            <td class="py-1.5 px-2">6d¹⁰ 7s²</td>
+                                            <td class="py-1.5 px-2 text-amber-300">Rất cao (như khí trơ)</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Yếu (~50 kJ/mol)</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-slate-200">Hg (80)</td>
+                                            <td class="py-1.5 px-2">5d¹⁰ 6s²</td>
+                                            <td class="py-1.5 px-2 text-cyan-300">Cao (lỏng ở 25 °C)</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Hỗn hống mạnh</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-1.5 px-2 font-bold text-slate-200">Pb (82)</td>
+                                            <td class="py-1.5 px-2">6s² 6p²</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Thấp (kim loại nặng)</td>
+                                            <td class="py-1.5 px-2 text-slate-400">Liên kết kim loại mạnh</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Ghi chú tóm tắt chế độ -->
+                        <div id="fl114LabNoteCard" class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                            <strong class="text-violet-300">Phản ứng ²⁴⁴Pu + ⁴⁸Ca:</strong> Nhờ hạt nhân đạn <span class="font-mono text-cyan-300">⁴⁸Ca</span> có cấu trúc vỏ kín kép (Z=20, N=28) và độ dư khối âm, năng lượng kích thích <span class="font-mono text-amber-300">E*</span> đủ thấp để hạt nhân hợp thành siêu nặng sống sót sau khi bốc hơi 3–5 neutron.
+                        </div>
+                    </div>
+
+                    <!-- Cột Canvas mô phỏng thời gian thực -->
+                    <div class="lg:col-span-7 flex flex-col">
+                        <div class="relative flex-1 rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden min-h-[410px] sm:min-h-[460px]" id="fl114-lab-wrapper">
+                            <canvas id="fl114LabCanvas" class="w-full h-full block"></canvas>
+                            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap justify-between items-center gap-2 pointer-events-none bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 text-[11px] font-mono">
+                                <span id="fl114LabLeftTag" class="text-violet-300">CHẾ ĐỘ A: PHẢN ỨNG TỔNG HỢP ²⁴⁴Pu + ⁴⁸Ca</span>
+                                <span id="fl114LabRightTag" class="text-cyan-300">E_chùm: 230–275 MeV • Kênh 3n / 4n / 5n</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Ý NGHĨA NGHIÊN CỨU & ỨNG DỤNG (#applications) & BÀI TRẮC NGHIỆM 3 CÂU HỎI (#quiz) -->
+        <section id="applications" class="scroll-mt-20 space-y-16">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full fl-badge-grad shadow-fl114-violet"></span>
+                        Ý Nghĩa Nghiên Cứu &amp; Ứng Dụng Khoa Học Của Flerovi (Fl - 114)
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Nghiên cứu Flerovi ở quy mô từng nguyên tử đơn lẻ giúp kiểm nghiệm giới hạn của bảng tuần hoàn tương đối tính, cấu trúc vỏ hạt nhân siêu nặng và kỹ thuật sắc ký nguyên tử cực nhạy.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Thẻ 1: Hóa học tương đối tính & Đóng vỏ 7p₁/₂ -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-violet-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-violet-500/15 border border-violet-400/30 flex items-center justify-center text-violet-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Hóa học tương đối tính &amp; Đóng vỏ 7p₁/₂</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Sự ổn định tương đối tính của cặp <span class="font-mono text-cyan-300">7s²</span> và phân lớp đóng <span class="font-mono text-violet-300">7p₁/₂²</span> làm thay đổi mạnh tính chất hóa học của <span class="font-mono text-white">Fl</span> so với chì (<span class="font-mono text-slate-300">Pb</span>), kiểm chứng lý thuyết Dirac–Fock cho nguyên tố siêu nặng.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 2: Đảo bền vững & Cấu trúc vỏ N = 184 -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-cyan-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="3" x2="12" y2="8"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Đảo bền vững &amp; Cấu trúc vỏ N = 184</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Các đồng vị <span class="font-mono text-cyan-300">²⁸⁶Fl – ²⁸⁹Fl</span> tiến gần vùng <span class="font-mono text-amber-300">N = 184</span> và <span class="font-mono text-violet-300">Z = 114</span>, cung cấp dữ liệu thực nghiệm về rào cản phân hạch và sự cạnh tranh giữa phân rã α và tự phân hạch (SF).
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 3: Hợp hạch siêu nặng & Kênh bốc hơi neutron -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-amber-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Hợp hạch siêu nặng &amp; Kênh bốc hơi neutron</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Phân tích phân bố tiết diện theo năng lượng chùm <span class="font-mono text-cyan-300">⁴⁸Ca</span> qua các kênh <span class="font-mono text-amber-300">3n, 4n, 5n</span> trên bia <span class="font-mono text-violet-300">²⁴⁴Pu</span> tối ưu hóa chiến lược tổng hợp các đồng vị mới.
+                        </p>
+                    </div>
+
+                    <!-- Thẻ 4: Sắc ký khí đơn nguyên tử & Vật lý đầu dò -->
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-indigo-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-300 mb-5">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Sắc ký khí đơn nguyên tử &amp; Vật lý đầu dò</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Sắc ký nhiệt khí trên dãy đầu dò bán dẫn phủ <span class="font-mono text-amber-300">Au</span> hoặc <span class="font-mono text-cyan-300">SiO₂</span> ghi nhận từng nguyên tử đơn lẻ có chu kỳ bán rã vài giây, kết hợp đo năng lượng α và sự kiện tự phân hạch.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. BÀI TRẮC NGHIỆM 3 CÂU HỎI TƯƠNG TÁC (#quiz) -->
+            <div id="quiz" class="rounded-3xl glass-card border border-slate-800 p-6 sm:p-8 scroll-mt-20">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-violet-400 uppercase tracking-wider">Đánh giá kiến thức vật lý hạt nhân siêu nặng &amp; cấu trúc nguyên tử Fl - 114</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Bài Trắc Nghiệm 3 Câu Hỏi Về Flerovi (Fl - 114)
+                        </h3>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-slate-950 border border-slate-800 font-mono text-sm">
+                            Điểm: <span id="fl114QuizScore" class="text-violet-400 font-bold">0 / 3</span>
+                        </div>
+                        <button type="button" id="resetFl114QuizBtn"
+                            class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-mono text-slate-200 transition-colors cursor-pointer">
+                            Làm lại
+                        </button>
+                    </div>
+                </div>
+
+                <div id="fl114QuizContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+                    <!-- Câu hỏi được render bởi JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER KHOA HỌC NGẮN GỌN BẰNG TIẾNG VIỆT -->
+    <footer class="relative z-10 border-t border-slate-800/90 bg-slate-950 mt-16 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-mono">
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full fl-badge-grad animate-pulse"></span>
+                <span>Fl-114 · FLEROVIUM (²⁸⁹Fl • t₁/₂ ~ 1,9–2,6 s) • FLNR JINR DUBNA</span>
+            </div>
+            <div class="text-slate-500 text-center sm:text-right">
+                Z = 114 • [289] u • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² (7p₁/₂²) • Nhóm 14, Chu kỳ 7 • IUPAC 2012
+            </div>
+        </div>
+    </footer>
+
+    <!-- MÃ JAVASCRIPT TƯƠNG TÁC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // =========================================================================
+            // 1. THẺ Ô NGUYÊN TỐ TUẦN HOÀN TƯƠNG TÁC Fl - 114
+            // Chế độ A: Siêu nặng 7p² & Nhóm 14
+            // Chế độ B: Tổng hợp ²⁴⁴Pu + ⁴⁸Ca & Sắc ký khí Au
+            // =========================================================================
+            const fl114PeriodicTile = document.getElementById('fl114PeriodicTile');
+            const toggleFl114TileBtn = document.getElementById('toggleFl114TileBtn');
+            const toggleFl114TileLabel = document.getElementById('toggleFl114TileLabel');
+            const tileZ114 = document.getElementById('tileZ114');
+            const tileBadge114 = document.getElementById('tileBadge114');
+            const tileSymbol114 = document.getElementById('tileSymbol114');
+            const tileSub114 = document.getElementById('tileSub114');
+            const tileKey1Label = document.getElementById('tileKey1Label');
+            const tileKey1Val = document.getElementById('tileKey1Val');
+            const tileKey2Label = document.getElementById('tileKey2Label');
+            const tileKey2Val = document.getElementById('tileKey2Val');
+            const tileSummary114 = document.getElementById('tileSummary114');
+            let isFlModeA = true;
+
+            function toggleFl114TileMode() {
+                isFlModeA = !isFlModeA;
+                if (isFlModeA) {
+                    fl114PeriodicTile.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-violet-400/65 shadow-fl114-violet transition-all duration-500 hover:scale-[1.02]';
+                    tileZ114.className = 'font-mono text-4xl font-extrabold text-violet-300 transition-colors';
+                    tileBadge114.className = 'inline-block px-2.5 py-0.5 rounded-full bg-violet-500/20 text-violet-200 font-mono text-[10px] border border-violet-400/40 transition-all';
+                    tileBadge114.textContent = 'Siêu nặng 7p² & Nhóm 14';
+                    tileSymbol114.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-violet-200 to-cyan-300 drop-shadow-[0_0_20px_rgba(139,92,246,0.65)] transition-all duration-500';
+                    tileSub114.className = 'text-xs font-mono text-cyan-300 mt-1';
+                    tileSub114.textContent = '[289] u • [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² (7p₁/₂²) • Nhóm 14';
+                    tileKey1Label.textContent = 'Hiệu ứng lượng tử:';
+                    tileKey1Val.textContent = 'Bền 7s² & đóng vỏ 7p₁/₂²';
+                    tileKey2Label.textContent = 'Hành vi hóa học:';
+                    tileKey2Val.textContent = 'Dễ bay hơi • Trạng thái +2';
+                    tileSummary114.textContent = 'Phân lớp 7p₁/₂² hạ năng lượng mạnh do tách spin-quỹ đạo, tạo cấu trúc bán-kín làm Fl có tính bay hơi cao hơn nhiều so với chì (Pb).';
+                    toggleFl114TileLabel.textContent = 'Đổi sang: Tổng hợp ²⁴⁴Pu + ⁴⁸Ca & Sắc ký khí Au';
+                } else {
+                    fl114PeriodicTile.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-cyan-400/65 shadow-fl114-cyan transition-all duration-500 hover:scale-[1.02]';
+                    tileZ114.className = 'font-mono text-4xl font-extrabold text-cyan-300 transition-colors';
+                    tileBadge114.className = 'inline-block px-2.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-200 font-mono text-[10px] border border-cyan-400/40 transition-all';
+                    tileBadge114.textContent = 'Tổng hợp ²⁴⁴Pu + ⁴⁸Ca & Sắc ký khí Au';
+                    tileSymbol114.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-cyan-200 to-amber-300 drop-shadow-[0_0_20px_rgba(6,182,212,0.65)] transition-all duration-500';
+                    tileSub114.className = 'text-xs font-mono text-amber-300 mt-1';
+                    tileSub114.textContent = 'FLNR Dubna: ²⁴⁴Pu + ⁴⁸Ca • Sắc ký nhiệt trên Au';
+                    tileKey1Label.textContent = 'Phản ứng tạo hạt:';
+                    tileKey1Val.textContent = '²⁴⁴Pu + ⁴⁸Ca → ²⁸⁹Fl + 3n';
+                    tileKey2Label.textContent = 'Sắc ký nguyên tử:';
+                    tileKey2Val.textContent = 'Ngưng tụ ở nhiệt độ thấp trên Au';
+                    tileSummary114.textContent = 'Tổng hợp qua ²⁴⁴Pu + ⁴⁸Ca tại FLNR Dubna và khảo sát độ bay hơi bằng sắc ký nhiệt khí trên bề mặt vàng (Au).';
+                    toggleFl114TileLabel.textContent = 'Đổi sang: Siêu nặng 7p² & Nhóm 14';
+                }
+            }
+
+            toggleFl114TileBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggleFl114TileMode();
+            });
+            fl114PeriodicTile.addEventListener('click', toggleFl114TileMode);
+            fl114PeriodicTile.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleFl114TileMode();
+                }
+            });
+
+
+            // =========================================================================
+            // 2. MÔ HÌNH NGUYÊN TỬ & HẠT NHÂN ²⁸⁹Fl TƯƠNG TÁC
+            // (114p + 175n, 7 lớp vỏ: K:2, L:8, M:18, N:32, O:32, P:18, Q:4)
+            // =========================================================================
+            const atomCanvas = document.getElementById('fl114AtomCanvas');
+            const aCtx = atomCanvas.getContext('2d');
+            const atomWrapper = document.getElementById('fl114-atom-wrapper');
+
+            const fl114AlphaGammaBtn = document.getElementById('fl114AlphaGammaBtn');
+            const fl114PlayPauseBtn = document.getElementById('fl114PlayPauseBtn');
+            const fl114SpeedSlider = document.getElementById('fl114SpeedSlider');
+            const fl114SpeedValue = document.getElementById('fl114SpeedValue');
+            const toggleFl114OrbitsBtn = document.getElementById('toggleFl114OrbitsBtn');
+            const toggleFl114OrbitsKnob = document.getElementById('toggleFl114OrbitsKnob');
+            const toggleFl1143DBtn = document.getElementById('toggleFl1143DBtn');
+            const toggleFl114RelEmphasisBtn = document.getElementById('toggleFl114RelEmphasisBtn');
+            const fl114PulseHud = document.getElementById('fl114PulseHud');
+            const fl114ShellDetail = document.getElementById('fl114ShellDetail');
+
+            let fl114AtomPlaying = true;
+            let fl114Speed = 1.0;
+            let showFl114Orbits = true;
+            let fl114Is3D = true;
+            let flRelEmphasis = true;
+            let lastFl114AtomTs = 0;
+            let fl114SimTime = 0;
+            let activeFlShell = 'Q';
+            let gammaFlashTimer = 0;
+
+            // 7 lớp vỏ của Flerovi (Z = 114): K:2, L:8, M:18, N:32, O:32 (5f14), P:18 (6d10), Q:4 (7s2 7p2) => 114 electron
+            const fl114Shells = [
+                { name: 'K', count: 2,  radiusRatio: 0.14, speed: 2.65, tiltY: 0.44, angle: 0.20 },
+                { name: 'L', count: 8,  radiusRatio: 0.26, speed: 2.20, tiltY: 0.44, angle: -0.25 },
+                { name: 'M', count: 18, radiusRatio: 0.38, speed: 1.80, tiltY: 0.44, angle: 0.35 },
+                { name: 'N', count: 32, radiusRatio: 0.51, speed: 1.46, tiltY: 0.44, angle: -0.18 },
+                { name: 'O', count: 32, radiusRatio: 0.65, speed: 1.18, tiltY: 0.44, angle: 0.28 },
+                { name: 'P', count: 18, radiusRatio: 0.79, speed: 0.94, tiltY: 0.44, angle: -0.22 },
+                { name: 'Q', count: 4,  radiusRatio: 0.92, speed: 0.76, tiltY: 0.44, angle: 0.14 }
+            ];
+
+            const flShellDetailMap = {
+                K: '<strong class="text-violet-300 font-mono">Lớp K (n=1 • 2 e⁻ — Phân lớp 1s²):</strong> Lớp vỏ nội cùng chịu trường điện hạt nhân +114e mạnh mẽ với tốc độ tương đối tính cao.',
+                L: '<strong class="text-violet-300 font-mono">Lớp L (n=2 • 8 e⁻ — Phân lớp 2s² 2p⁶):</strong> Lớp vỏ bão hòa 8 electron với độ tách spin-quỹ đạo lớn ở phân lớp 2p.',
+                M: '<strong class="text-violet-300 font-mono">Lớp M (n=3 • 18 e⁻ — Phân lớp 3s² 3p⁶ 3d¹⁰):</strong> Lớp vỏ bão hòa 18 electron tham gia chắn điện tích hạt nhân.',
+                N: '<strong class="text-violet-300 font-mono">Lớp N (n=4 • 32 e⁻ — Phân lớp 4s² 4p⁶ 4d¹⁰ 4f¹⁴):</strong> Lớp vỏ 32 electron đầy đủ trong cấu trúc nguyên tử nặng.',
+                O: '<strong class="text-indigo-300 font-mono">Lớp O (n=5 • 32 e⁻ — Chứa phân lớp 5f¹⁴ bão hòa):</strong> Phân lớp <span class="font-mono text-indigo-300">5f¹⁴</span> chắn kém, tăng hiệu ứng tương đối tính lên các lớp vỏ ngoài.',
+                P: '<strong class="text-cyan-300 font-mono">Lớp P (n=6 • 18 e⁻ — Phân lớp 6s² 6p⁶ 6d¹⁰ bão hòa):</strong> Phân lớp <span class="font-mono text-cyan-300">6d¹⁰</span> đầy đủ tạo lớp nền vững chắc dưới lớp hóa trị chu kỳ 7.',
+                Q: '<strong class="text-violet-300 font-mono">Lớp Q (n=7 • 4 e⁻ — Phân lớp 7s² &amp; 7p₁/₂²):</strong> Cặp <span class="font-mono text-cyan-300">7s²</span> co rút sâu và phân lớp đóng <span class="font-mono text-violet-300">7p₁/₂²</span> hạ năng lượng mạnh do tách spin-quỹ đạo, tạo khe năng lượng tới <span class="font-mono text-amber-300">7p₃/₂</span> và khiến <span class="font-mono text-white">Fl</span> dễ bay hơi hơn dự đoán đơn thuần từ chì.'
+            };
+
+            function syncFlShellSelection() {
+                document.querySelectorAll('.fl-shell-item').forEach(btn => {
+                    const k = btn.getAttribute('data-fl-shell');
+                    const sel = k === activeFlShell;
+                    if (k === 'Q') {
+                        btn.className = sel
+                            ? 'fl-shell-item p-1.5 rounded-lg bg-violet-950/90 border-2 border-violet-300 transition-all cursor-pointer'
+                            : 'fl-shell-item p-1.5 rounded-lg bg-violet-950/85 border border-violet-400/60 hover:border-violet-300 transition-all cursor-pointer';
+                    } else if (k === 'P') {
+                        btn.className = sel
+                            ? 'fl-shell-item p-1.5 rounded-lg bg-cyan-950/90 border-2 border-cyan-300 transition-all cursor-pointer'
+                            : 'fl-shell-item p-1.5 rounded-lg bg-cyan-950/65 border border-cyan-400/50 hover:border-cyan-300 transition-all cursor-pointer';
+                    } else if (k === 'O') {
+                        btn.className = sel
+                            ? 'fl-shell-item p-1.5 rounded-lg bg-indigo-950/90 border-2 border-indigo-300 transition-all cursor-pointer'
+                            : 'fl-shell-item p-1.5 rounded-lg bg-indigo-950/65 border border-indigo-400/50 hover:border-indigo-300 transition-all cursor-pointer';
+                    } else {
+                        btn.className = sel
+                            ? 'fl-shell-item p-1.5 rounded-lg bg-slate-800 border-2 border-violet-400 transition-all cursor-pointer'
+                            : 'fl-shell-item p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-violet-400/60 transition-all cursor-pointer';
+                    }
+                });
+            }
+
+            document.querySelectorAll('.fl-shell-item').forEach(btn => {
+                const k = btn.getAttribute('data-fl-shell');
+                btn.addEventListener('click', () => {
+                    activeFlShell = k;
+                    syncFlShellSelection();
+                    if (flShellDetailMap[k]) {
+                        fl114ShellDetail.innerHTML = flShellDetailMap[k];
+                    }
+                });
+            });
+
+            // Hạt nhân Fl-289: 114 proton + 175 neutron = 289 nucleon
+            const fl114Nucleons = [];
+            const totalFl114Nucleons = 289;
+            for (let i = 0; i < totalFl114Nucleons; i++) {
+                const phi = Math.acos(1 - 2 * (i + 0.5) / totalFl114Nucleons);
+                const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+                const rLayer = Math.cbrt((i + 1) / totalFl114Nucleons);
+                fl114Nucleons.push({
+                    x: Math.sin(phi) * Math.cos(theta) * rLayer,
+                    y: Math.sin(phi) * Math.sin(theta) * rLayer,
+                    z: Math.cos(phi) * rLayer,
+                    isProton: i < 114,
+                    phase: i * 0.57
+                });
+            }
+            for (let i = fl114Nucleons.length - 1; i > 0; i--) {
+                const j = (i * 114 + 37) % (i + 1);
+                const tmp = fl114Nucleons[i].isProton;
+                fl114Nucleons[i].isProton = fl114Nucleons[j].isProton;
+                fl114Nucleons[j].isProton = tmp;
+            }
+
+            const alphaClusters = [];
+            const gammaPhotons = [];
+
+            function triggerFlAlphaGammaPulse() {
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+
+                gammaFlashTimer = 1.0;
+
+                const alphaAngle = -Math.PI / 5 + (Math.random() - 0.5) * 0.5;
+                alphaClusters.push({
+                    x: cx,
+                    y: cy,
+                    vx: Math.cos(alphaAngle) * 185,
+                    vy: Math.sin(alphaAngle) * 185,
+                    spin: 0,
+                    life: 1.0
+                });
+
+                for (let g = 0; g < 14; g++) {
+                    const ang = (g / 14) * Math.PI * 2 + Math.random() * 0.18;
+                    gammaPhotons.push({
+                        x: cx + Math.cos(ang) * 24,
+                        y: cy + Math.sin(ang) * 24,
+                        vx: Math.cos(ang) * 235,
+                        vy: Math.sin(ang) * 235,
+                        angle: ang,
+                        phase: g * 0.5,
+                        life: 1.0
+                    });
+                }
+
+                fl114PulseHud.textContent = 'PHÁT XUNG ALPHA ⁴He²⁺ (2p + 2n) & PHOTON γ • PHÂN RÃ ²⁸⁹Fl → ²⁸⁵Cn';
+            }
+
+            fl114AlphaGammaBtn.addEventListener('click', triggerFlAlphaGammaPulse);
+
+            function resizeFl114AtomCanvas() {
+                const rect = atomWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                atomCanvas.width = rect.width * dpr;
+                atomCanvas.height = rect.height * dpr;
+                aCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeFl114AtomCanvas);
+            resizeFl114AtomCanvas();
+
+            fl114PlayPauseBtn.addEventListener('click', () => {
+                fl114AtomPlaying = !fl114AtomPlaying;
+                fl114PlayPauseBtn.textContent = fl114AtomPlaying ? 'Tạm dừng' : 'Tiếp tục';
+            });
+
+            fl114SpeedSlider.addEventListener('input', (e) => {
+                fl114Speed = parseFloat(e.target.value);
+                fl114SpeedValue.textContent = fl114Speed.toFixed(1) + 'x';
+            });
+
+            toggleFl114OrbitsBtn.addEventListener('click', () => {
+                showFl114Orbits = !showFl114Orbits;
+                toggleFl114OrbitsBtn.setAttribute('aria-pressed', showFl114Orbits);
+                toggleFl114OrbitsBtn.classList.toggle('bg-violet-500', showFl114Orbits);
+                toggleFl114OrbitsBtn.classList.toggle('bg-slate-700', !showFl114Orbits);
+                toggleFl114OrbitsKnob.classList.toggle('translate-x-5', showFl114Orbits);
+                toggleFl114OrbitsKnob.classList.toggle('translate-x-0', !showFl114Orbits);
+            });
+
+            toggleFl1143DBtn.addEventListener('click', () => {
+                fl114Is3D = !fl114Is3D;
+                toggleFl1143DBtn.textContent = fl114Is3D ? 'Phép chiếu: 3D' : 'Phép chiếu: 2D';
+            });
+
+            toggleFl114RelEmphasisBtn.addEventListener('click', () => {
+                flRelEmphasis = !flRelEmphasis;
+                toggleFl114RelEmphasisBtn.textContent = flRelEmphasis ? '7s² 7p₁/₂²: Bật' : '7s² 7p₁/₂²: Tắt';
+            });
+
+            function renderFl114Atom(timestamp) {
+                if (!lastFl114AtomTs) lastFl114AtomTs = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastFl114AtomTs) / 1000);
+                lastFl114AtomTs = timestamp;
+                if (fl114AtomPlaying) {
+                    fl114SimTime += dt * fl114Speed;
+                }
+                if (gammaFlashTimer > 0) {
+                    gammaFlashTimer = Math.max(0, gammaFlashTimer - dt * 1.4);
+                }
+
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.46;
+
+                aCtx.clearRect(0, 0, width, height);
+
+                const aura = aCtx.createRadialGradient(cx, cy, 8, cx, cy, maxR * 0.96);
+                aura.addColorStop(0, `rgba(139, 92, 246, ${0.18 + gammaFlashTimer * 0.28})`);
+                aura.addColorStop(0.55, `rgba(6, 182, 212, ${0.12 + gammaFlashTimer * 0.18})`);
+                aura.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                aCtx.fillStyle = aura;
+                aCtx.fillRect(0, 0, width, height);
+
+                if (gammaFlashTimer > 0) {
+                    const shockR = (1 - gammaFlashTimer) * maxR * 0.95;
+                    aCtx.beginPath();
+                    aCtx.arc(cx, cy, shockR, 0, Math.PI * 2);
+                    aCtx.strokeStyle = `rgba(245, 158, 11, ${gammaFlashTimer * 0.78})`;
+                    aCtx.lineWidth = 2.5;
+                    aCtx.stroke();
+                }
+
+                for (let i = gammaPhotons.length - 1; i >= 0; i--) {
+                    const w = gammaPhotons[i];
+                    if (fl114AtomPlaying) {
+                        w.x += w.vx * dt;
+                        w.y += w.vy * dt;
+                        w.life -= dt * 0.85;
+                        w.phase += dt * 30;
+                    }
+                    if (w.life <= 0) {
+                        gammaPhotons.splice(i, 1);
+                        continue;
+                    }
+
+                    aCtx.save();
+                    aCtx.translate(w.x, w.y);
+                    aCtx.rotate(w.angle);
+                    aCtx.beginPath();
+                    for (let wx = -14; wx <= 14; wx += 2) {
+                        const wy = Math.sin(wx * 0.58 - w.phase) * 3.8;
+                        if (wx === -14) aCtx.moveTo(wx, wy);
+                        else aCtx.lineTo(wx, wy);
+                    }
+                    aCtx.strokeStyle = `rgba(245, 158, 11, ${w.life})`;
+                    aCtx.lineWidth = 2;
+                    aCtx.shadowBlur = 10;
+                    aCtx.shadowColor = '#f59e0b';
+                    aCtx.stroke();
+                    aCtx.restore();
+                }
+
+                const drawList = [];
+
+                fl114Shells.forEach((shell, sIdx) => {
+                    const r = maxR * shell.radiusRatio;
+                    const tiltY = fl114Is3D ? shell.tiltY : 1.0;
+                    const rot = fl114Is3D ? shell.angle : 0;
+                    const isSelectedShell = shell.name === activeFlShell;
+
+                    if (showFl114Orbits) {
+                        aCtx.save();
+                        aCtx.translate(cx, cy);
+                        aCtx.rotate(rot);
+                        aCtx.scale(1, tiltY);
+                        aCtx.beginPath();
+                        aCtx.arc(0, 0, r, 0, Math.PI * 2);
+                        if (isSelectedShell) {
+                            aCtx.strokeStyle = 'rgba(139, 92, 246, 0.88)';
+                            aCtx.lineWidth = 2.4;
+                        } else if (sIdx === 6) {
+                            aCtx.strokeStyle = flRelEmphasis ? 'rgba(6, 182, 212, 0.55)' : 'rgba(148, 163, 184, 0.25)';
+                            aCtx.lineWidth = flRelEmphasis ? 1.6 : 1.1;
+                        } else if (sIdx === 5) {
+                            aCtx.strokeStyle = 'rgba(6, 182, 212, 0.42)';
+                            aCtx.lineWidth = 1.4;
+                        } else if (sIdx === 4) {
+                            aCtx.strokeStyle = 'rgba(99, 102, 241, 0.34)';
+                            aCtx.lineWidth = 1.3;
+                        } else {
+                            aCtx.strokeStyle = 'rgba(148, 163, 184, 0.16)';
+                            aCtx.lineWidth = 1;
+                        }
+                        aCtx.stroke();
+                        aCtx.restore();
+                    }
+
+                    const dir = sIdx % 2 === 0 ? 1 : -1;
+                    for (let e = 0; e < shell.count; e++) {
+                        const baseAngle = (e / shell.count) * Math.PI * 2;
+                        const theta = baseAngle + fl114SimTime * shell.speed * dir;
+
+                        const lx = Math.cos(theta) * r;
+                        const ly = Math.sin(theta) * r * tiltY;
+                        const rx = lx * Math.cos(rot) - ly * Math.sin(rot);
+                        const ry = lx * Math.sin(rot) + ly * Math.cos(rot);
+                        const zDepth = fl114Is3D ? Math.sin(theta) * r : 4;
+
+                        // Trên lớp Q (4 electron): e=0,1 là 7p1/2^2 (tím), e=2,3 là 7s^2 (lục lam)
+                        const isQ7pHalf = sIdx === 6 && e < 2;
+                        const isQ7sTwo = sIdx === 6 && e >= 2;
+                        const isP6d = sIdx === 5 && e < 10;
+                        const isO5f = sIdx === 4 && e < 14;
+
+                        drawList.push({
+                            type: 'electron',
+                            x: cx + rx,
+                            y: cy + ry,
+                            z: zDepth,
+                            isQ7pHalf,
+                            isQ7sTwo,
+                            isP6d,
+                            isO5f,
+                            isSelectedShell
+                        });
+                    }
+                });
+
+                const vibAmp = fl114AtomPlaying ? 1.2 : 0;
+                const nVibX = Math.sin(timestamp * 0.026) * vibAmp;
+                const nVibY = Math.cos(timestamp * 0.031) * vibAmp;
+                drawList.push({
+                    type: 'nucleus',
+                    x: cx + nVibX,
+                    y: cy + nVibY,
+                    z: 0,
+                    radius: Math.max(16, maxR * 0.098)
+                });
+
+                drawList.sort((a, b) => a.z - b.z);
+
+                drawList.forEach(item => {
+                    if (item.type === 'nucleus') {
+                        const nGlow = aCtx.createRadialGradient(item.x, item.y, 2, item.x, item.y, item.radius * 2.2);
+                        nGlow.addColorStop(0, 'rgba(139, 92, 246, 0.55)');
+                        nGlow.addColorStop(0.55, 'rgba(6, 182, 212, 0.24)');
+                        nGlow.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                        aCtx.fillStyle = nGlow;
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, item.radius * 2.2, 0, Math.PI * 2);
+                        aCtx.fill();
+
+                        const rotNuc = fl114SimTime * 0.55;
+                        const sortedNuc = fl114Nucleons.map(n => {
+                            const nx = n.x * Math.cos(rotNuc) - n.z * Math.sin(rotNuc);
+                            const nz = n.x * Math.sin(rotNuc) + n.z * Math.cos(rotNuc);
+                            return { ...n, rx: nx, rz: nz };
+                        }).sort((a, b) => a.rz - b.rz);
+
+                        sortedNuc.forEach(n => {
+                            const jx = Math.sin(timestamp * 0.021 + n.phase) * (vibAmp * 0.45);
+                            const jy = Math.cos(timestamp * 0.024 + n.phase) * (vibAmp * 0.45);
+                            const px = item.x + n.rx * item.radius + jx;
+                            const py = item.y + n.y * item.radius + jy;
+                            const pSize = Math.max(1.9, item.radius * 0.18);
+
+                            aCtx.beginPath();
+                            aCtx.arc(px, py, pSize, 0, Math.PI * 2);
+                            if (n.isProton) {
+                                aCtx.fillStyle = n.rz > 0 ? '#a78bfa' : '#7c3aed';
+                            } else {
+                                aCtx.fillStyle = n.rz > 0 ? '#e2e8f0' : '#64748b';
+                            }
+                            aCtx.fill();
+                        });
+                    } else {
+                        const scale = fl114Is3D ? (1 + (item.z / maxR) * 0.20) : 1;
+                        const valActive = flRelEmphasis && (item.isQ7pHalf || item.isQ7sTwo);
+                        const highlight = valActive || item.isP6d || item.isO5f || item.isSelectedShell;
+                        const eRad = Math.max(2.1, (valActive ? 5.0 : (highlight ? 3.5 : 2.6)) * scale);
+
+                        if (item.isQ7pHalf && flRelEmphasis) {
+                            aCtx.shadowBlur = 18;
+                            aCtx.shadowColor = '#8b5cf6';
+                            aCtx.fillStyle = '#ddd6fe';
+                        } else if (item.isQ7sTwo && flRelEmphasis) {
+                            aCtx.shadowBlur = 16;
+                            aCtx.shadowColor = '#06b6d4';
+                            aCtx.fillStyle = '#a5f3fc';
+                        } else if (item.isP6d) {
+                            aCtx.shadowBlur = 11;
+                            aCtx.shadowColor = '#06b6d4';
+                            aCtx.fillStyle = '#a5f3fc';
+                        } else if (item.isO5f) {
+                            aCtx.shadowBlur = 9;
+                            aCtx.shadowColor = '#6366f1';
+                            aCtx.fillStyle = '#c7d2fe';
+                        } else if (item.isSelectedShell) {
+                            aCtx.shadowBlur = 8;
+                            aCtx.shadowColor = '#a78bfa';
+                            aCtx.fillStyle = '#ede9fe';
+                        } else {
+                            aCtx.shadowBlur = 4;
+                            aCtx.shadowColor = '#cbd5e1';
+                            aCtx.fillStyle = '#e2e8f0';
+                        }
+
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, eRad, 0, Math.PI * 2);
+                        aCtx.fill();
+                        aCtx.shadowBlur = 0;
+                    }
+                });
+
+                for (let i = alphaClusters.length - 1; i >= 0; i--) {
+                    const al = alphaClusters[i];
+                    if (fl114AtomPlaying) {
+                        al.x += al.vx * dt;
+                        al.y += al.vy * dt;
+                        al.spin += dt * 7.5;
+                        al.life -= dt * 0.55;
+                    }
+                    if (al.life <= 0) {
+                        alphaClusters.splice(i, 1);
+                        continue;
+                    }
+
+                    aCtx.save();
+                    aCtx.globalAlpha = Math.min(1, al.life * 1.3);
+                    const offsets = [
+                        { dx: -4.5, dy: -4.5, p: true },
+                        { dx: 4.5, dy: 4.5, p: true },
+                        { dx: 4.5, dy: -4.5, p: false },
+                        { dx: -4.5, dy: 4.5, p: false }
+                    ];
+                    offsets.forEach(o => {
+                        const rx = o.dx * Math.cos(al.spin) - o.dy * Math.sin(al.spin);
+                        const ry = o.dx * Math.sin(al.spin) + o.dy * Math.cos(al.spin);
+                        aCtx.beginPath();
+                        aCtx.arc(al.x + rx, al.y + ry, 4.2, 0, Math.PI * 2);
+                        aCtx.fillStyle = o.p ? '#a78bfa' : '#f8fafc';
+                        aCtx.fill();
+                    });
+
+                    aCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    aCtx.fillStyle = '#fde68a';
+                    aCtx.fillText('α (⁴He²⁺)', al.x + 12, al.y - 6);
+                    aCtx.restore();
+                }
+
+                requestAnimationFrame(renderFl114Atom);
+            }
+            requestAnimationFrame(renderFl114Atom);
+
+
+            // =========================================================================
+            // 3. 4 TAB TRẠNG THÁI / ĐỒNG VỊ & BIỂU ĐỒ TƯƠNG TÁC (#history)
+            // Trục hoành: E* (20–55 MeV) cho Fl0 / Fl2+ / 286Fl-288Fl, hoặc E_α (8,5–11,0 MeV) cho 289Fl
+            // Trục tung: Tiết diện / Tỷ lệ ngưng tụ (%)
+            // =========================================================================
+            const btnFlTab0 = document.getElementById('btnFlTab0');
+            const btnFlTabIon = document.getElementById('btnFlTabIon');
+            const btnFlTab289 = document.getElementById('btnFlTab289');
+            const btnFlTab286_288 = document.getElementById('btnFlTab286_288');
+
+            const flStateSwatch = document.getElementById('flStateSwatch');
+            const flStateBadge = document.getElementById('flStateBadge');
+            const flStateTitle = document.getElementById('flStateTitle');
+            const flStateDesc = document.getElementById('flStateDesc');
+            const flStateHighlight = document.getElementById('flStateHighlight');
+            const flStateNote = document.getElementById('flStateNote');
+            const flChartHeaderTitle = document.getElementById('flChartHeaderTitle');
+            const flSpecHoverReadout = document.getElementById('flSpecHoverReadout');
+            const flSpecModeTag = document.getElementById('flSpecModeTag');
+            const flCurveLegend = document.getElementById('flCurveLegend');
+            const flSpecCanvas = document.getElementById('flSpectrumCanvas');
+            const sCtx = flSpecCanvas.getContext('2d');
+
+            let activeFlTab = 'fl0'; // 'fl0' | 'ion' | 'fl289' | 'fl286_288'
+            let flHoverRatio = 0.42;
+
+            function selectFlTab(mode) {
+                activeFlTab = mode;
+
+                btnFlTab0.className = mode === 'fl0'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-violet-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-violet-300 hover:text-white transition-all cursor-pointer';
+
+                btnFlTabIon.className = mode === 'ion'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-cyan-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer';
+
+                btnFlTab289.className = mode === 'fl289'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-indigo-500 text-white transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-indigo-300 hover:text-white transition-all cursor-pointer';
+
+                btnFlTab286_288.className = mode === 'fl286_288'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+
+                if (mode === 'fl0') {
+                    flStateSwatch.className = 'w-6 h-6 rounded-full bg-violet-400 shadow-[0_0_16px_rgba(139,92,246,0.85)] flex-shrink-0 transition-all';
+                    flStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-500/15 border border-violet-400/40 text-violet-200 font-mono text-xs font-bold';
+                    flStateBadge.textContent = 'Fl⁰ ([Rn] 5f¹⁴ 6d¹⁰ 7s² 7p₂) • Đóng vỏ phụ 7p₁/₂²';
+                    flStateTitle.textContent = 'Nguyên Tử Trung Hòa Fl⁰ — Bền Vững Tương Đối Tính & Độ Bay Hơi Cao';
+                    flStateDesc.innerHTML = 'Trong nguyên tử <strong class="text-violet-300">Fl⁰</strong>, hiệu ứng tương đối tính làm co rút lớp vỏ <strong class="font-mono text-cyan-300">7s²</strong> và hạ thấp mức <strong class="font-mono text-violet-300">7p₁/₂²</strong>, tạo nên cấu hình lớp ngoài đóng-bán-kín khá bền. Điều này làm giảm khả năng tạo liên kết kim loại mạnh, khiến <span class="font-mono text-amber-300">Fl</span> dễ bay hơi hơn nhiều so với chì (<span class="font-mono text-slate-300">Pb</span>).';
+                    flStateHighlight.textContent = 'Khối lượng riêng dự đoán ~11,4 g/cm³ • Tương tác yếu trên bề mặt Au';
+                    flStateNote.textContent = 'Khoảng cách lớn giữa 7p₁/₂ và 7p₃/₂ làm Flerovi có nhiều nét tương đồng về độ bay hơi với nguyên tố khí hiếm hoặc kim loại bay hơi.';
+                    flChartHeaderTitle.textContent = 'TIẾT DIỆN / TỶ LỆ NGƯNG TỤ THEO NĂNG LƯỢNG KÍCH THÍCH E* (20–55 MeV)';
+                    flSpecModeTag.textContent = 'E* (20–55 MeV) • Tiết diện / Ngưng tụ';
+                    flCurveLegend.textContent = '● Đường liền: Tỷ lệ ngưng tụ / Tiết diện chuẩn hóa • Đường đứt: Kênh bốc hơi neutron';
+                    flCurveLegend.className = 'text-violet-300 font-bold';
+                    flHoverRatio = 0.42;
+                } else if (mode === 'ion') {
+                    flStateSwatch.className = 'w-6 h-6 rounded-full bg-cyan-400 shadow-[0_0_16px_rgba(6,182,212,0.85)] flex-shrink-0 transition-all';
+                    flStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-200 font-mono text-xs font-bold';
+                    flStateBadge.textContent = 'Fl²⁺ (7s² 7p₁/₂²) / Fl⁴⁺ • Trạng thái oxy hóa Nhóm 14';
+                    flStateTitle.textContent = 'Trạng Thái Hóa Học Fl²⁺ (Ưu Thế) & Fl⁴⁺';
+                    flStateDesc.innerHTML = 'Do cặp <strong class="font-mono text-violet-300">7p₁/₂²</strong> và <strong class="font-mono text-cyan-300">7s²</strong> liên kết chặt tương đối tính, trạng thái <strong class="text-cyan-300">Fl²⁺</strong> được dự đoán bền hơn <strong class="text-amber-300">Fl⁴⁺</strong>, thể hiện xu hướng tăng độ bền số oxy hóa +2 xuống cuối Nhóm 14.';
+                    flStateHighlight.textContent = 'Fl²⁺ bền hơn Fl⁴⁺ • Tương tác phụ thuộc độ phân cực bề mặt';
+                    flStateNote.textContent = 'Sự tách spin-quỹ đạo lớn làm tăng năng lượng ion hóa thứ ba và thứ tư so với các nguyên tố nhẹ hơn.';
+                    flChartHeaderTitle.textContent = 'ĐƯỜNG CONG TỶ LỆ NGƯNG TỤ / TIẾT DIỆN QUY ĐỔI THEO E* (20–55 MeV)';
+                    flSpecModeTag.textContent = 'Trạng thái Fl²⁺ / Fl⁴⁺';
+                    flCurveLegend.textContent = '● Đường liền: Đường cong trạng thái Fl²⁺ • Đường đứt: Đường cong đối chiếu Fl⁴⁺';
+                    flCurveLegend.className = 'text-cyan-300 font-bold';
+                    flHoverRatio = 0.52;
+                } else if (mode === 'fl289') {
+                    flStateSwatch.className = 'w-6 h-6 rounded-full bg-indigo-400 shadow-[0_0_16px_rgba(99,102,241,0.85)] flex-shrink-0 transition-all';
+                    flStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/15 border border-indigo-400/40 text-indigo-200 font-mono text-xs font-bold';
+                    flStateBadge.textContent = '²⁸⁹Fl (N = 175) • t₁/₂ ~ 1,9–2,6 s • E_α ~ 9,82 MeV';
+                    flStateTitle.textContent = 'Đồng Vị Tiêu Biểu ²⁸⁹Fl — Phân Rã Alpha & Chuỗi Tới ²⁸⁵Cn';
+                    flStateDesc.innerHTML = 'Đồng vị <strong class="text-indigo-300">²⁸⁹Fl</strong> (114 proton, 175 neutron) có chu kỳ bán rã khoảng <strong class="text-amber-300">1,9–2,6 giây</strong>, phát hạt alpha quanh <span class="font-mono text-cyan-300">E_α ~ 9,82 MeV</span> chuyển thành <span class="font-mono text-white">²⁸⁵Cn</span>, là mốc quan trọng kết nối cấu trúc hạt nhân và hóa học siêu nặng.';
+                    flStateHighlight.textContent = 't₁/₂ ~ 1,9–2,6 s • E_α ~ 9,82 MeV • ²⁸⁹Fl → α → ²⁸⁵Cn';
+                    flStateNote.textContent = '²⁸⁹Fl được quan sát trong các thực nghiệm ²⁴⁴Pu + ⁴⁸Ca và chuỗi phân rã của hạt nhân mẹ nặng hơn.';
+                    flChartHeaderTitle.textContent = 'PHỔ NĂNG LƯỢNG ALPHA E_α (8,5–11,0 MeV) & TỶ LỆ NHẬN DIỆN CỦA ²⁸⁹Fl';
+                    flSpecModeTag.textContent = 'E_α (8,5–11,0 MeV) • ²⁸⁹Fl';
+                    flCurveLegend.textContent = '● Đường liền: Đỉnh E_α của ²⁸⁹Fl (~9,82 MeV) • Đường đứt: Phông / Phân bố lân cận';
+                    flCurveLegend.className = 'text-indigo-300 font-bold';
+                    flHoverRatio = 0.528;
+                } else {
+                    flStateSwatch.className = 'w-6 h-6 rounded-full bg-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.85)] flex-shrink-0 transition-all';
+                    flStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold';
+                    flStateBadge.textContent = '²⁸⁶Fl – ²⁸⁸Fl • Kênh 3n–5n & Tự phân hạch (SF)';
+                    flStateTitle.textContent = 'Nhóm Đồng Vị ²⁸⁶Fl – ²⁸⁸Fl — Phân Rã α & Tự Phân Hạch (SF)';
+                    flStateDesc.innerHTML = 'Các đồng vị <strong class="text-amber-300">²⁸⁶Fl – ²⁸⁸Fl</strong> được tạo ra ở các mức năng lượng kích thích cao hơn của phản ứng <span class="font-mono text-cyan-300">²⁴⁴Pu + ⁴⁸Ca</span>, thể hiện sự cạnh tranh rõ rệt giữa <strong class="text-violet-300">phân rã alpha (α)</strong> và <strong class="text-amber-300">tự phân hạch (SF)</strong>.';
+                    flStateHighlight.textContent = 'Kênh 4n (²⁸⁸Fl) & 5n (²⁸⁷Fl) • Tỷ lệ SF / α biến thiên theo số neutron';
+                    flStateNote.textContent = 'Khảo sát ²⁸⁶Fl – ²⁸⁸Fl giúp xác định độ cao rào cản phân hạch trong vùng Z = 114.';
+                    flChartHeaderTitle.textContent = 'TIẾT DIỆN KÊNH ²⁸⁶Fl – ²⁸⁸Fl THEO NĂNG LƯỢNG KÍCH THÍCH E* (20–55 MeV)';
+                    flSpecModeTag.textContent = 'E* (20–55 MeV) • ²⁸⁶Fl – ²⁸⁸Fl';
+                    flCurveLegend.textContent = '● Đường liền: Kênh 4n (²⁸⁸Fl) • Đường đứt: Kênh 5n (²⁸⁷Fl)';
+                    flCurveLegend.className = 'text-amber-300 font-bold';
+                    flHoverRatio = 0.63;
+                }
+                drawFlSpectrumChart();
+            }
+
+            btnFlTab0.addEventListener('click', () => selectFlTab('fl0'));
+            btnFlTabIon.addEventListener('click', () => selectFlTab('ion'));
+            btnFlTab289.addEventListener('click', () => selectFlTab('fl289'));
+            btnFlTab286_288.addEventListener('click', () => selectFlTab('fl286_288'));
+
+            // Trục hoành:
+            // - Khi activeFlTab === 'fl289': E_α từ 8,5 MeV (r=0) đến 11,0 MeV (r=1)
+            // - Các tab khác: E* từ 20,0 MeV (r=0) đến 55,0 MeV (r=1)
+            function getFlChartValueAtRatio(r) {
+                if (activeFlTab === 'fl289') {
+                    const eAlpha = 8.5 + r * 2.5;
+                    const primary = Math.min(1, 0.06 + 0.90 * Math.exp(-Math.pow((eAlpha - 9.82) / 0.16, 2)));
+                    const secondary = Math.min(1, 0.04 + 0.35 * Math.exp(-Math.pow((eAlpha - 10.25) / 0.25, 2)));
+                    return {
+                        axisLabel: 'E_α',
+                        axisVal: eAlpha,
+                        axisUnit: 'MeV',
+                        primary,
+                        secondary,
+                        metricLabel: 'Tỷ lệ ngưng tụ / nhận diện'
+                    };
+                }
+
+                const eStar = 20.0 + r * 35.0;
+                let primary = 0.08;
+                let secondary = 0.08;
+
+                if (activeFlTab === 'fl0') {
+                    primary = Math.min(1, 0.08 + 0.86 * Math.exp(-Math.pow((eStar - 34.5) / 5.2, 2)));
+                    secondary = Math.min(1, 0.05 + 0.68 * Math.exp(-Math.pow((eStar - 42.5) / 5.5, 2)));
+                } else if (activeFlTab === 'ion') {
+                    primary = Math.min(1, 0.10 + 0.82 * Math.exp(-Math.pow((eStar - 35.0) / 6.0, 2)));
+                    secondary = Math.min(1, 0.06 + 0.55 * Math.exp(-Math.pow((eStar - 44.0) / 6.5, 2)));
+                } else {
+                    primary = Math.min(1, 0.06 + 0.88 * Math.exp(-Math.pow((eStar - 42.0) / 4.8, 2)));
+                    secondary = Math.min(1, 0.05 + 0.72 * Math.exp(-Math.pow((eStar - 50.0) / 5.0, 2)));
+                }
+
+                return {
+                    axisLabel: 'E*',
+                    axisVal: eStar,
+                    axisUnit: 'MeV',
+                    primary,
+                    secondary,
+                    metricLabel: 'Tiết diện / Tỷ lệ ngưng tụ'
+                };
+            }
+
+            function drawFlSpectrumChart() {
+                const dpr = window.devicePixelRatio || 1;
+                const rect = flSpecCanvas.getBoundingClientRect();
+                const width = rect.width || flSpecCanvas.parentElement.clientWidth - 32;
+                const height = rect.height || 240;
+                flSpecCanvas.width = width * dpr;
+                flSpecCanvas.height = height * dpr;
+                sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                sCtx.clearRect(0, 0, width, height);
+
+                const padL = 44;
+                const padR = 16;
+                const padT = 18;
+                const padB = 34;
+                const plotW = Math.max(40, width - padL - padR);
+                const plotH = Math.max(40, height - padT - padB);
+
+                // Trục tung (Tiết diện / Tỷ lệ ngưng tụ %)
+                sCtx.font = '9px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'right';
+                [100, 75, 50, 25, 0].forEach(pct => {
+                    const y = padT + (1 - pct / 100) * plotH;
+                    sCtx.fillStyle = '#94a3b8';
+                    sCtx.fillText(`${pct}%`, padL - 6, y + 3);
+                    sCtx.beginPath();
+                    sCtx.moveTo(padL, y);
+                    sCtx.lineTo(padL + plotW, y);
+                    sCtx.strokeStyle = 'rgba(71, 85, 105, 0.22)';
+                    sCtx.stroke();
+                });
+
+                // Thanh gradient trục hoành
+                const barGrad = sCtx.createLinearGradient(padL, 0, padL + plotW, 0);
+                barGrad.addColorStop(0.0, '#06b6d4');
+                barGrad.addColorStop(0.5, '#8b5cf6');
+                barGrad.addColorStop(1.0, '#f59e0b');
+                sCtx.fillStyle = barGrad;
+                sCtx.globalAlpha = 0.65;
+                sCtx.fillRect(padL, padT + plotH + 4, plotW, 6);
+                sCtx.globalAlpha = 1;
+
+                // Nhãn trục hoành
+                sCtx.font = '10px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'center';
+                if (activeFlTab === 'fl289') {
+                    [8.5, 9.0, 9.82, 10.5, 11.0].forEach(val => {
+                        const r = (val - 8.5) / 2.5;
+                        const x = padL + r * plotW;
+                        const isPeak = val === 9.82;
+                        sCtx.fillStyle = isPeak ? '#c4b5fd' : '#94a3b8';
+                        sCtx.fillText(`${val.toString().replace('.', ',')} MeV`, x, padT + plotH + 23);
+                        sCtx.beginPath();
+                        sCtx.moveTo(x, padT);
+                        sCtx.lineTo(x, padT + plotH);
+                        sCtx.strokeStyle = isPeak ? 'rgba(139, 92, 246, 0.35)' : 'rgba(71, 85, 105, 0.18)';
+                        sCtx.stroke();
+                    });
+                } else {
+                    [20, 28, 35, 42, 50, 55].forEach(val => {
+                        const r = (val - 20) / 35;
+                        const x = padL + r * plotW;
+                        const isPeak = val === 35 || val === 42;
+                        sCtx.fillStyle = isPeak ? '#67e8f9' : '#94a3b8';
+                        sCtx.fillText(`${val} MeV`, x, padT + plotH + 23);
+                        sCtx.beginPath();
+                        sCtx.moveTo(x, padT);
+                        sCtx.lineTo(x, padT + plotH);
+                        sCtx.strokeStyle = isPeak ? 'rgba(6, 182, 212, 0.32)' : 'rgba(71, 85, 105, 0.18)';
+                        sCtx.stroke();
+                    });
+                }
+
+                let strokeCol = '#8b5cf6';
+                let fillCol = 'rgba(139, 92, 246, 0.22)';
+                if (activeFlTab === 'ion') {
+                    strokeCol = '#06b6d4';
+                    fillCol = 'rgba(6, 182, 212, 0.20)';
+                } else if (activeFlTab === 'fl289') {
+                    strokeCol = '#6366f1';
+                    fillCol = 'rgba(99, 102, 241, 0.22)';
+                } else if (activeFlTab === 'fl286_288') {
+                    strokeCol = '#f59e0b';
+                    fillCol = 'rgba(245, 158, 11, 0.20)';
+                }
+
+                // Đường phụ nét đứt
+                sCtx.save();
+                sCtx.setLineDash([5, 4]);
+                sCtx.beginPath();
+                for (let px = 0; px <= plotW; px++) {
+                    const r = px / plotW;
+                    const { secondary } = getFlChartValueAtRatio(r);
+                    const y = padT + plotH * (1 - secondary);
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.strokeStyle = 'rgba(6, 182, 212, 0.65)';
+                sCtx.lineWidth = 1.7;
+                sCtx.stroke();
+                sCtx.restore();
+
+                // Vùng & đường chính liền nét
+                sCtx.beginPath();
+                sCtx.moveTo(padL, padT + plotH);
+                for (let px = 0; px <= plotW; px++) {
+                    const r = px / plotW;
+                    const { primary } = getFlChartValueAtRatio(r);
+                    const y = padT + plotH * (1 - primary);
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.lineTo(padL + plotW, padT + plotH);
+                sCtx.closePath();
+                sCtx.fillStyle = fillCol;
+                sCtx.fill();
+
+                sCtx.beginPath();
+                for (let px = 0; px <= plotW; px++) {
+                    const r = px / plotW;
+                    const { primary } = getFlChartValueAtRatio(r);
+                    const y = padT + plotH * (1 - primary);
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.strokeStyle = strokeCol;
+                sCtx.lineWidth = 2.5;
+                sCtx.stroke();
+
+                // Đường gióng chữ thập & tooltip nổi
+                const hx = padL + flHoverRatio * plotW;
+                const info = getFlChartValueAtRatio(flHoverRatio);
+                const hy = padT + plotH * (1 - info.primary);
+
+                sCtx.strokeStyle = 'rgba(248, 250, 252, 0.45)';
+                sCtx.setLineDash([3, 3]);
+                sCtx.beginPath();
+                sCtx.moveTo(hx, padT);
+                sCtx.lineTo(hx, padT + plotH);
+                sCtx.moveTo(padL, hy);
+                sCtx.lineTo(padL + plotW, hy);
+                sCtx.stroke();
+                sCtx.setLineDash([]);
+
+                sCtx.beginPath();
+                sCtx.arc(hx, hy, 5, 0, Math.PI * 2);
+                sCtx.fillStyle = strokeCol;
+                sCtx.fill();
+
+                const valStr = info.axisVal.toFixed(2).replace('.', ',');
+                const pctInt = Math.round(info.primary * 100);
+                const tipText = `${info.axisLabel} = ${valStr} ${info.axisUnit} • ${pctInt}%`;
+
+                sCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                const tw = sCtx.measureText(tipText).width + 14;
+                const tx = Math.min(padL + plotW - tw - 4, Math.max(padL + 4, hx + 8));
+                const ty = Math.max(padT + 6, Math.min(padT + plotH - 24, hy - 22));
+                sCtx.fillStyle = 'rgba(2, 6, 23, 0.92)';
+                sCtx.strokeStyle = strokeCol;
+                sCtx.lineWidth = 1;
+                sCtx.beginPath();
+                sCtx.roundRect(tx, ty, tw, 18, 6);
+                sCtx.fill();
+                sCtx.stroke();
+                sCtx.fillStyle = '#f8fafc';
+                sCtx.textAlign = 'left';
+                sCtx.fillText(tipText, tx + 7, ty + 12);
+
+                flSpecHoverReadout.textContent =
+                    `${info.axisLabel}: ${valStr} ${info.axisUnit} • ${info.metricLabel}: ${pctInt}% • Kênh phụ: ${Math.round(info.secondary * 100)}%`;
+            }
+
+            flSpecCanvas.addEventListener('mousemove', (e) => {
+                const rect = flSpecCanvas.getBoundingClientRect();
+                const padL = 44;
+                const padR = 16;
+                const plotW = Math.max(40, rect.width - padL - padR);
+                flHoverRatio = Math.min(1, Math.max(0, (e.clientX - rect.left - padL) / plotW));
+                drawFlSpectrumChart();
+            });
+
+            window.addEventListener('resize', drawFlSpectrumChart);
+            drawFlSpectrumChart();
+
+
+            // =========================================================================
+            // 4. PHÒNG THÍ NGHIỆM KHOA HỌC HAI CHẾ ĐỘ (#lab)
+            // Chế độ A: Phản ứng tổng hợp 244Pu + 48Ca (230–275 MeV, 3n/4n/5n)
+            // Chế độ B: Sắc ký khí & Chuỗi phân rã (+35 °C đến -170 °C trên Au / SiO2)
+            // =========================================================================
+            const btnFlLabModeA = document.getElementById('btnFlLabModeA');
+            const btnFlLabModeB = document.getElementById('btnFlLabModeB');
+            const flSynthesisPanel = document.getElementById('flSynthesisPanel');
+            const flChromatographyPanel = document.getElementById('flChromatographyPanel');
+            const fl114LabNoteCard = document.getElementById('fl114LabNoteCard');
+            const fl114LabLeftTag = document.getElementById('fl114LabLeftTag');
+            const fl114LabRightTag = document.getElementById('fl114LabRightTag');
+
+            const flChannelSelect = document.getElementById('flChannelSelect');
+            const flBeamSlider = document.getElementById('flBeamSlider');
+            const flBeamValue = document.getElementById('flBeamValue');
+            const flExcitationReadout = document.getElementById('flExcitationReadout');
+            const flSurvivalReadout = document.getElementById('flSurvivalReadout');
+            const flCrossSectionReadout = document.getElementById('flCrossSectionReadout');
+            const flWeeklyAtomsReadout = document.getElementById('flWeeklyAtomsReadout');
+
+            const flTempSlider = document.getElementById('flTempSlider');
+            const flTempValue = document.getElementById('flTempValue');
+            const btnDetectorAu = document.getElementById('btnDetectorAu');
+            const btnDetectorSiO2 = document.getElementById('btnDetectorSiO2');
+            const flAdsorptionReadout = document.getElementById('flAdsorptionReadout');
+
+            const fl114LabCanvas = document.getElementById('fl114LabCanvas');
+            const lCtx = fl114LabCanvas.getContext('2d');
+            const fl114LabWrapper = document.getElementById('fl114-lab-wrapper');
+
+            let currentFlLabMode = 'synthesis'; // 'synthesis' | 'chromatography'
+            let flChannelKey = '3n';            // '3n' | '4n' | '5n'
+            let flBeamMeV = 242.0;              // 230 .. 275 MeV
+            let flTempC = -65;                  // -170 .. +35 °C
+            let flDetectorType = 'au';          // 'au' | 'sio2'
+
+            const flChannelConfigs = {
+                '3n': {
+                    label: '²⁴⁴Pu + ⁴⁸Ca → ²⁸⁹Fl + 3n',
+                    optBeam: 242.0,
+                    baseEStar: 34.5,
+                    peakSigma: 8.4,
+                    widthMeV: 6.5,
+                    survLabel: '~2,8 × 10⁻⁸'
+                },
+                '4n': {
+                    label: '²⁴⁴Pu + ⁴⁸Ca → ²⁸⁸Fl + 4n',
+                    optBeam: 252.0,
+                    baseEStar: 42.5,
+                    peakSigma: 6.2,
+                    widthMeV: 6.8,
+                    survLabel: '~1,4 × 10⁻⁸'
+                },
+                '5n': {
+                    label: '²⁴⁴Pu + ⁴⁸Ca → ²⁸⁷Fl + 5n',
+                    optBeam: 262.0,
+                    baseEStar: 50.5,
+                    peakSigma: 1.9,
+                    widthMeV: 7.2,
+                    survLabel: '~3,5 × 10⁻⁹'
+                }
+            };
+
+            function computeFlSynthesisMetrics() {
+                const cfg = flChannelConfigs[flChannelKey];
+                const deltaE = flBeamMeV - cfg.optBeam;
+                const eStar = Math.max(22.0, cfg.baseEStar + deltaE * 0.78);
+                const gauss = Math.exp(-Math.pow(deltaE / cfg.widthMeV, 2));
+                const sigmaPb = Math.max(0.05, cfg.peakSigma * gauss);
+                const atomsPerWeek = sigmaPb * 1.7;
+                return { cfg, eStar, sigmaPb, atomsPerWeek, gauss };
+            }
+
+            function computeFlDepositionProb() {
+                // Xác suất ngưng tụ tăng khi nhiệt độ hạ xuống vùng sắc ký lạnh
+                const centerTemp = flDetectorType === 'au' ? -65 : -95;
+                const normTemp = (flTempC - (-170)) / (35 - (-170)); // 0 (-170°C) -> 1 (+35°C)
+                const rawProb = 1 / (1 + Math.exp((flTempC - centerTemp) / 28));
+                return { normTemp, depProb: Math.min(0.98, Math.max(0.05, rawProb)) };
+            }
+
+            function updateFl114LabReadouts() {
+                flBeamValue.textContent = `${flBeamMeV.toFixed(1).replace('.', ',')} MeV`;
+                const syn = computeFlSynthesisMetrics();
+                flExcitationReadout.textContent = `~${syn.eStar.toFixed(1).replace('.', ',')} MeV`;
+                flSurvivalReadout.textContent = syn.cfg.survLabel;
+                flCrossSectionReadout.textContent = `~${syn.sigmaPb.toFixed(1).replace('.', ',')} pb`;
+                flWeeklyAtomsReadout.textContent = `~${syn.atomsPerWeek.toFixed(1).replace('.', ',')} nguyên tử / tuần`;
+
+                flTempValue.textContent = `${flTempC > 0 ? '+' : ''}${flTempC} °C`;
+                const dep = computeFlDepositionProb();
+                if (flDetectorType === 'au') {
+                    flAdsorptionReadout.innerHTML = `<div class="text-cyan-300 font-bold">Đầu dò Vàng (Au) • Tỷ lệ ngưng tụ ở ${flTempC} °C: ${Math.round(dep.depProb * 100)}% • -ΔH_ads ~ 35–50 kJ/mol</div><div class="text-[11px] text-slate-300 font-sans">Chuỗi phân rã: ²⁸⁹Fl (α, ~2,1 s) → ²⁸⁵Cn (α, ~29 s) → ²⁸¹Ds (SF / α) → ²⁷⁷Hs.</div>`;
+                } else {
+                    flAdsorptionReadout.innerHTML = `<div class="text-violet-300 font-bold">Đầu dò Thạch anh (SiO₂) • Tỷ lệ ngưng tụ ở ${flTempC} °C: ${Math.round(dep.depProb * 100)}% • Tương tác vật lý yếu</div><div class="text-[11px] text-slate-300 font-sans">Chuỗi phân rã: ²⁸⁹Fl (α, ~2,1 s) → ²⁸⁵Cn (α, ~29 s) → ²⁸¹Ds (SF / α) → ²⁷⁷Hs.</div>`;
+                }
+            }
+
+            document.querySelectorAll('.fl-beam-preset').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const b = parseFloat(btn.getAttribute('data-fl-beam'));
+                    flBeamMeV = b;
+                    flBeamSlider.value = b;
+                    if (b <= 245) flChannelKey = '3n';
+                    else if (b <= 257) flChannelKey = '4n';
+                    else flChannelKey = '5n';
+                    flChannelSelect.value = flChannelKey;
+                    updateFl114LabReadouts();
+                });
+            });
+
+            btnDetectorAu.addEventListener('click', () => {
+                flDetectorType = 'au';
+                btnDetectorAu.className = 'p-2 rounded-xl bg-amber-400 text-slate-950 font-bold border border-amber-300 transition-all cursor-pointer';
+                btnDetectorSiO2.className = 'p-2 rounded-xl bg-slate-900 text-cyan-300 hover:text-white font-bold border border-slate-700 transition-all cursor-pointer';
+                updateFl114LabReadouts();
+            });
+
+            btnDetectorSiO2.addEventListener('click', () => {
+                flDetectorType = 'sio2';
+                btnDetectorSiO2.className = 'p-2 rounded-xl bg-cyan-400 text-slate-950 font-bold border border-cyan-300 transition-all cursor-pointer';
+                btnDetectorAu.className = 'p-2 rounded-xl bg-slate-900 text-amber-300 hover:text-white font-bold border border-slate-700 transition-all cursor-pointer';
+                updateFl114LabReadouts();
+            });
+
+            btnFlLabModeA.addEventListener('click', () => {
+                currentFlLabMode = 'synthesis';
+                btnFlLabModeA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-violet-400 text-slate-950 shadow-fl114-violet transition-all cursor-pointer';
+                btnFlLabModeB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-cyan-300 hover:text-white transition-all cursor-pointer';
+                flSynthesisPanel.classList.remove('hidden');
+                flChromatographyPanel.classList.add('hidden');
+                fl114LabNoteCard.innerHTML = '<strong class="text-violet-300">Phản ứng ²⁴⁴Pu + ⁴⁸Ca:</strong> Nhờ hạt nhân đạn <span class="font-mono text-cyan-300">⁴⁸Ca</span> có cấu trúc vỏ kín kép (Z=20, N=28) và độ dư khối âm, năng lượng kích thích <span class="font-mono text-amber-300">E*</span> đủ thấp để hạt nhân hợp thành siêu nặng sống sót sau khi bốc hơi 3–5 neutron.';
+                fl114LabLeftTag.textContent = 'CHẾ ĐỘ A: PHẢN ỨNG TỔNG HỢP ²⁴⁴Pu + ⁴⁸Ca';
+                fl114LabLeftTag.className = 'text-violet-300';
+                fl114LabRightTag.textContent = 'E_chùm: 230–275 MeV • Kênh 3n / 4n / 5n';
+            });
+
+            btnFlLabModeB.addEventListener('click', () => {
+                currentFlLabMode = 'chromatography';
+                btnFlLabModeB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-cyan-400 text-slate-950 shadow-fl114-cyan transition-all cursor-pointer';
+                btnFlLabModeA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-violet-300 hover:text-white transition-all cursor-pointer';
+                flChromatographyPanel.classList.remove('hidden');
+                flSynthesisPanel.classList.add('hidden');
+                fl114LabNoteCard.innerHTML = '<strong class="text-cyan-300">Sắc ký nhiệt khí đơn nguyên tử:</strong> Nguyên tử <span class="font-mono text-violet-300">Fl</span> mang theo dòng khí trơ qua dãy đầu dò có gradient nhiệt từ <span class="font-mono text-amber-300">+35 °C đến -170 °C</span>, giúp xác định vị trí ngưng tụ trên <span class="font-mono text-white">Au</span> hoặc <span class="font-mono text-cyan-300">SiO₂</span> và chuỗi phân rã ²⁸⁹Fl → ²⁸⁵Cn → ²⁸¹Ds.';
+                fl114LabLeftTag.textContent = 'CHẾ ĐỘ B: SẮC KÝ KHÍ & CHUỖI PHÂN RÃ';
+                fl114LabLeftTag.className = 'text-cyan-300';
+                fl114LabRightTag.textContent = 'Gradient +35 °C → -170 °C • Đầu dò Au / SiO₂';
+            });
+
+            flChannelSelect.addEventListener('change', (e) => {
+                flChannelKey = e.target.value;
+                flBeamMeV = flChannelConfigs[flChannelKey].optBeam;
+                flBeamSlider.value = flBeamMeV;
+                updateFl114LabReadouts();
+            });
+
+            flBeamSlider.addEventListener('input', (e) => {
+                flBeamMeV = parseFloat(e.target.value);
+                updateFl114LabReadouts();
+            });
+
+            flTempSlider.addEventListener('input', (e) => {
+                flTempC = parseInt(e.target.value, 10);
+                updateFl114LabReadouts();
+            });
+
+            function resizeFl114LabCanvas() {
+                const rect = fl114LabWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                fl114LabCanvas.width = rect.width * dpr;
+                fl114LabCanvas.height = rect.height * dpr;
+                lCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeFl114LabCanvas);
+            resizeFl114LabCanvas();
+
+            function renderFl114Lab(timestamp) {
+                const dpr = window.devicePixelRatio || 1;
+                const width = fl114LabCanvas.width / dpr;
+                const height = fl114LabCanvas.height / dpr;
+                if (width === 0 || height === 0) {
+                    requestAnimationFrame(renderFl114Lab);
+                    return;
+                }
+
+                lCtx.clearRect(0, 0, width, height);
+
+                const padX = 24;
+                const topY = 24;
+                const boxW = Math.max(160, width - padX * 2);
+                const boxH = Math.max(160, height - 105);
+
+                if (currentFlLabMode === 'synthesis') {
+                    const syn = computeFlSynthesisMetrics();
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(139, 92, 246, 0.45)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    // Mô phỏng ống chùm 48Ca -> bia 244Pu -> tách từ/điện -> đầu dò Fl
+                    const laneY = topY + boxH * 0.34;
+                    const startX = padX + 34;
+                    const targetX = padX + boxW * 0.48;
+                    const detX = padX + boxW - 38;
+
+                    lCtx.strokeStyle = 'rgba(148, 163, 184, 0.28)';
+                    lCtx.lineWidth = 8;
+                    lCtx.beginPath();
+                    lCtx.moveTo(startX, laneY);
+                    lCtx.lineTo(detX, laneY);
+                    lCtx.stroke();
+
+                    lCtx.fillStyle = 'rgba(139, 92, 246, 0.35)';
+                    lCtx.strokeStyle = '#8b5cf6';
+                    lCtx.lineWidth = 2;
+                    lCtx.fillRect(targetX - 5, laneY - 24, 10, 48);
+                    lCtx.strokeRect(targetX - 5, laneY - 24, 10, 48);
+                    lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'center';
+                    lCtx.fillStyle = '#ddd6fe';
+                    lCtx.fillText('Bia ²⁴⁴Pu', targetX, laneY - 30);
+
+                    lCtx.fillStyle = 'rgba(6, 182, 212, 0.35)';
+                    lCtx.strokeStyle = '#06b6d4';
+                    lCtx.fillRect(detX - 6, laneY - 22, 12, 44);
+                    lCtx.strokeRect(detX - 6, laneY - 22, 12, 44);
+                    lCtx.fillStyle = '#a5f3fc';
+                    lCtx.fillText('Đầu dò', detX, laneY - 28);
+
+                    const speedFactor = 0.0010 + ((flBeamMeV - 230) / 45) * 0.0015;
+                    for (let i = 0; i < 5; i++) {
+                        const prog = ((timestamp * speedFactor + i * 0.2) % 1);
+                        const ix = startX + prog * (targetX - startX);
+                        lCtx.beginPath();
+                        lCtx.arc(ix, laneY, 3.8, 0, Math.PI * 2);
+                        lCtx.fillStyle = '#67e8f9';
+                        lCtx.fill();
+                    }
+
+                    const recProg = ((timestamp * 0.0009) % 1);
+                    const rx = targetX + recProg * (detX - targetX);
+                    lCtx.beginPath();
+                    lCtx.arc(rx, laneY, 4.5 + syn.gauss * 3.5, 0, Math.PI * 2);
+                    lCtx.fillStyle = syn.gauss > 0.45 ? '#a78bfa' : '#64748b';
+                    lCtx.fill();
+
+                    const barX = padX + 22;
+                    const barW = boxW - 44;
+                    const barY = topY + boxH * 0.72;
+                    lCtx.textAlign = 'left';
+                    lCtx.font = '10px "JetBrains Mono", monospace';
+                    lCtx.fillStyle = '#cbd5e1';
+                    lCtx.fillText(`Độ khớp kênh ${flChannelKey.toUpperCase()}: ${Math.round(syn.gauss * 100)}% • Tiết diện σ ≈ ${syn.sigmaPb.toFixed(1).replace('.', ',')} pb`, barX, barY - 8);
+
+                    lCtx.fillStyle = 'rgba(30, 41, 59, 0.9)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(barX, barY, barW, 12, 6);
+                    lCtx.fill();
+
+                    lCtx.fillStyle = syn.gauss > 0.6 ? '#a78bfa' : (syn.gauss > 0.25 ? '#22d3ee' : '#fbbf24');
+                    lCtx.beginPath();
+                    lCtx.roundRect(barX, barY, Math.max(6, syn.gauss * barW), 12, 6);
+                    lCtx.fill();
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.fillStyle = '#ddd6fe';
+                    lCtx.fillText(
+                        `KÊNH: ${syn.cfg.label} • E_chùm = ${flBeamMeV.toFixed(1).replace('.', ',')} MeV`,
+                        padX,
+                        topY + boxH + 22
+                    );
+                    lCtx.fillStyle = '#67e8f9';
+                    lCtx.fillText(
+                        `E* ≈ ${syn.eStar.toFixed(1).replace('.', ',')} MeV • σ ≈ ${syn.sigmaPb.toFixed(1).replace('.', ',')} pb • ~${syn.atomsPerWeek.toFixed(1).replace('.', ',')} NGUYÊN TỬ/TUẦN`,
+                        padX,
+                        topY + boxH + 38
+                    );
+                } else {
+                    // Mô phỏng kênh sắc ký nhiệt khí (+35 °C đến -170 °C) trên đầu dò Au / SiO2
+                    const dep = computeFlDepositionProb();
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(6, 182, 212, 0.45)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    const colX = padX + 24;
+                    const colW = boxW - 48;
+                    const colY = topY + 26;
+                    const colH = 38;
+
+                    const tempGrad = lCtx.createLinearGradient(colX, 0, colX + colW, 0);
+                    tempGrad.addColorStop(0.0, 'rgba(6, 182, 212, 0.45)');
+                    tempGrad.addColorStop(0.55, 'rgba(99, 102, 241, 0.35)');
+                    tempGrad.addColorStop(1.0, 'rgba(245, 158, 11, 0.45)');
+                    lCtx.fillStyle = tempGrad;
+                    lCtx.strokeStyle = flDetectorType === 'au' ? '#f59e0b' : '#06b6d4';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(colX, colY, colW, colH, 8);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    lCtx.font = 'bold 10px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(`ĐẦU DÒ ${flDetectorType === 'au' ? 'VÀNG (Au)' : 'THẠCH ANH (SiO₂)'} • T = ${flTempC} °C`, colX + 10, colY + 16);
+                    lCtx.fillStyle = '#e2e8f0';
+                    lCtx.fillText(`Tỷ lệ ngưng tụ / giữ lại: ${Math.round(dep.depProb * 100)}%`, colX + 10, colY + 30);
+
+                    const travel = 1 - dep.depProb * 0.72;
+                    const atomProg = ((timestamp * 0.00075) % 1) * travel;
+                    const ax = colX + 14 + atomProg * Math.max(20, colW - 32);
+                    const ay = colY + colH * 0.5;
+
+                    lCtx.beginPath();
+                    lCtx.arc(ax, ay, 5.5, 0, Math.PI * 2);
+                    lCtx.fillStyle = '#a78bfa';
+                    lCtx.fill();
+
+                    // Chuỗi phân rã tiêu biểu: 289Fl -> 285Cn -> 281Ds -> 277Hs
+                    const chainSteps = [
+                        { id: '²⁸⁹Fl', sub: 'α • ~2,1s', col: '#8b5cf6' },
+                        { id: '²⁸⁵Cn', sub: 'α • ~29s',  col: '#06b6d4' },
+                        { id: '²⁸¹Ds', sub: 'SF / α',    col: '#f59e0b' },
+                        { id: '²⁷⁷Hs', sub: 'Hạt con',   col: '#6366f1' }
+                    ];
+                    const chainY = topY + boxH * 0.68;
+                    const stepW = colW / chainSteps.length;
+
+                    chainSteps.forEach((st, idx) => {
+                        const sx = colX + idx * stepW + stepW * 0.5;
+                        if (idx < chainSteps.length - 1) {
+                            lCtx.strokeStyle = 'rgba(148, 163, 184, 0.45)';
+                            lCtx.lineWidth = 1.5;
+                            lCtx.beginPath();
+                            lCtx.moveTo(sx + 16, chainY);
+                            lCtx.lineTo(sx + stepW - 16, chainY);
+                            lCtx.stroke();
+                        }
+                        lCtx.beginPath();
+                        lCtx.arc(sx, chainY, 14, 0, Math.PI * 2);
+                        lCtx.fillStyle = 'rgba(30, 41, 59, 0.95)';
+                        lCtx.strokeStyle = st.col;
+                        lCtx.lineWidth = 2;
+                        lCtx.fill();
+                        lCtx.stroke();
+
+                        lCtx.font = 'bold 9px "JetBrains Mono", monospace';
+                        lCtx.textAlign = 'center';
+                        lCtx.fillStyle = '#ffffff';
+                        lCtx.fillText(st.id, sx, chainY + 3);
+
+                        lCtx.fillStyle = '#94a3b8';
+                        lCtx.fillText(st.sub, sx, chainY + 25);
+                    });
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#67e8f9';
+                    lCtx.fillText(
+                        `SẮC KÝ NHIỆT: T = ${flTempC} °C • BỀ MẶT ${flDetectorType === 'au' ? 'Au' : 'SiO₂'} • NGƯNG TỤ ~${Math.round(dep.depProb * 100)}%`,
+                        padX,
+                        topY + boxH + 22
+                    );
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(
+                        'CHUỖI PHÂN RÃ: ²⁸⁹Fl (α) → ²⁸⁵Cn (α) → ²⁸¹Ds (SF/α) → ²⁷⁷Hs',
+                        padX,
+                        topY + boxH + 38
+                    );
+                }
+
+                requestAnimationFrame(renderFl114Lab);
+            }
+
+            updateFl114LabReadouts();
+            requestAnimationFrame(renderFl114Lab);
+
+
+            // =========================================================================
+            // 5. BÀI TRẮC NGHIỆM 3 CÂU HỎI VỀ FLEROVI (Fl - 114) (#quiz)
+            // =========================================================================
+            const fl114QuizQuestions = [
+                {
+                    question: '1. Flerovi (Fl) có số hiệu nguyên tử, vị trí nhóm/chu kỳ và cấu hình electron dự đoán nào?',
+                    options: [
+                        'Z = 114, Nhóm 14, Chu kỳ 7, cấu hình [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p² với phân lớp 7p₁/₂² được ổn định tương đối tính',
+                        'Z = 114, Nhóm 18, Chu kỳ 7, cấu hình [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶ (khí hiếm trơ)',
+                        'Z = 112, Nhóm 12, Chu kỳ 7, cấu hình [Rn] 5f¹⁴ 6d¹⁰ 7s²'
+                    ],
+                    correct: 0,
+                    explanation: 'Chính xác! Flerovi có Z = 114, thuộc Nhóm 14, Chu kỳ 7 với cấu hình [Rn] 5f¹⁴ 6d¹⁰ 7s² 7p², trong đó cặp 7s² co rút và phân lớp đóng 7p₁/₂² hạ thấp năng lượng do hiệu ứng tương đối tính.'
+                },
+                {
+                    question: '2. Flerovi được quan sát lần đầu bằng phản ứng hạt nhân nào, ở đâu và mang tên ai?',
+                    options: [
+                        'Phản ứng ²⁴⁴Pu + ⁴⁸Ca vào cuối 1998 / đầu 1999 tại FLNR (JINR Dubna) hợp tác cùng LLNL, đặt tên theo Georgy Flyorov (IUPAC phê chuẩn ngày 30–31/05/2012)',
+                        'Phản ứng ²⁰⁹Bi + ⁷⁰Zn tại RIKEN năm 2004, đặt tên theo Nhật Bản (Nihon)',
+                        'Phân rã tự nhiên của quặng pitchblende tại Paris năm 1898'
+                    ],
+                    correct: 0,
+                    explanation: 'Đúng vậy! Flerovi được quan sát lần đầu qua phản ứng ²⁴⁴Pu + ⁴⁸Ca tại Phòng thí nghiệm Phản ứng Hạt nhân Flerov (FLNR, Dubna) phối hợp với LLNL, và IUPAC phê chuẩn tên Flerovium ngày 30–31/05/2012 vinh danh Georgy Flyorov.'
+                },
+                {
+                    question: '3. Hiệu ứng tương đối tính ảnh hưởng thế nào đến tính dễ bay hơi và cơ chế phân rã tiêu biểu của Flerovi?',
+                    options: [
+                        'Đóng vỏ phụ tương đối tính 7p₁/₂² và bền hóa 7s² làm Fl dễ bay hơi hơn nhiều so với Pb; đồng vị tiêu biểu ²⁸⁹Fl (t₁/₂ ~ 1,9–2,6 s) phân rã chính qua alpha (α) và tự phân hạch (SF)',
+                        'Làm Fl trở thành chất rắn siêu cứng không thể bay hơi ở mọi nhiệt độ',
+                        'Làm ²⁸⁹Fl hoàn toàn bền vững với chu kỳ bán rã hàng tỷ năm'
+                    ],
+                    correct: 0,
+                    explanation: 'Tuyệt vời! Sự ổn định tương đối tính của lớp vỏ ngoài làm giảm tương tác liên kết mạnh, khiến Fl dễ bay hơi hơn chì (Pb), trong khi các đồng vị như ²⁸⁹Fl phân rã chủ yếu qua phát xạ alpha (α) và tự phân hạch (SF).'
+                }
+            ];
+
+            const fl114QuizContainer = document.getElementById('fl114QuizContainer');
+            const fl114QuizScore = document.getElementById('fl114QuizScore');
+            const resetFl114QuizBtn = document.getElementById('resetFl114QuizBtn');
+            let fl114UserAnswers = [null, null, null];
+
+            function renderFl114Quiz() {
+                fl114QuizContainer.innerHTML = '';
+                let score = 0;
+                fl114UserAnswers.forEach((ans, idx) => {
+                    if (ans === fl114QuizQuestions[idx].correct) score++;
+                });
+                fl114QuizScore.textContent = `${score} / ${fl114QuizQuestions.length}`;
+
+                fl114QuizQuestions.forEach((q, qIdx) => {
+                    const card = document.createElement('div');
+                    card.className = 'p-5 rounded-2xl bg-slate-950/90 border border-slate-800 flex flex-col justify-between space-y-4';
+
+                    const title = document.createElement('h4');
+                    title.className = 'font-bold text-white text-sm sm:text-base leading-snug';
+                    title.textContent = q.question;
+                    card.appendChild(title);
+
+                    const optsBox = document.createElement('div');
+                    optsBox.className = 'space-y-2';
+
+                    q.options.forEach((optText, oIdx) => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        const chosen = fl114UserAnswers[qIdx];
+                        const answered = chosen !== null;
+
+                        let cls = 'w-full text-left p-3 rounded-xl border text-xs sm:text-sm transition-all cursor-pointer ';
+                        if (!answered) {
+                            cls += 'bg-slate-900/90 border-slate-800 hover:border-violet-400/60 text-slate-200';
+                        } else if (oIdx === q.correct) {
+                            cls += 'bg-emerald-950/75 border-emerald-400 text-emerald-200 font-semibold';
+                        } else if (oIdx === chosen) {
+                            cls += 'bg-rose-950/75 border-rose-500 text-rose-200';
+                        } else {
+                            cls += 'bg-slate-900/40 border-slate-800/60 text-slate-500';
+                        }
+
+                        btn.className = cls;
+                        btn.textContent = optText;
+                        btn.disabled = answered;
+                        btn.addEventListener('click', () => {
+                            fl114UserAnswers[qIdx] = oIdx;
+                            renderFl114Quiz();
+                        });
+                        optsBox.appendChild(btn);
+                    });
+
+                    card.appendChild(optsBox);
+
+                    const fb = document.createElement('div');
+                    if (fl114UserAnswers[qIdx] !== null) {
+                        const ok = fl114UserAnswers[qIdx] === q.correct;
+                        fb.className = `p-3 rounded-xl text-xs leading-relaxed ${
+                            ok
+                                ? 'bg-emerald-500/10 border border-emerald-500/30 text-emerald-300'
+                                : 'bg-rose-500/10 border border-rose-500/30 text-rose-300'
+                        }`;
+                        fb.innerHTML = `<strong>${ok ? 'Chính xác!' : 'Chưa đúng!'}</strong> ${q.explanation}`;
+                    } else {
+                        fb.className = 'text-[11px] font-mono text-slate-500';
+                        fb.textContent = 'Nhấp vào một đáp án để chấm điểm, nhận phản hồi và xem giải thích.';
+                    }
+                    card.appendChild(fb);
+
+                    fl114QuizContainer.appendChild(card);
+                });
+            }
+
+            resetFl114QuizBtn.addEventListener('click', () => {
+                fl114UserAnswers = [null, null, null];
+                renderFl114Quiz();
+            });
+
+            renderFl114Quiz();
+        });
+    </script>
+</body>
+</html>
